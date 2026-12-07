@@ -1,0 +1,1130 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="draw.io" agent="drawio-mcp" version="24.0.0" pages="17">
+  <diagram id="p00_hub" name="00 - TỔNG QUAN &amp; MỤC LỤC">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1180" pageHeight="860" math="0" shadow="0" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hdr_page_title" value="&lt;b&gt;Go Internals &amp; Concurrency — MỤC LỤC BIỂU ĐỒ (16 trang chi tiết)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 1/17] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="830" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Obsidian)&lt;/b&gt;" link="obsidian://open?vault=Obsidian&amp;file=Vault_Diagrams_Overview" tooltip="Mở Vault_Diagrams_Overview.md trong Obsidian">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="890" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (2/17) →&lt;/b&gt;" link="data:page/id,p01" tooltip="Mở trang đầu tiên: 00 - Bản Đồ Tri Thức (Map of Content - MOC)">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="890" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="1060" height="4" as="geometry" />
+        </mxCell>
+        <UserObject id="hub_card_01" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#01 · 00&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Bản Đồ Tri Thức (Map of Content - MOC)&lt;/b&gt;" link="data:page/id,p01" tooltip="Nhảy tới trang: 00 - Bản Đồ Tri Thức (Map of Content - MOC)">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#EFF6FF;strokeColor=#2563EB;" vertex="1" parent="1">
+            <mxGeometry x="40" y="132" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_02" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#02 · 01&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Triết Lý Tối Giản: 25 Từ Khóa Bất Biến Của Go&lt;/b&gt;" link="data:page/id,p02" tooltip="Nhảy tới trang: 01 - Triết Lý Tối Giản: 25 Từ Khóa Bất Biến Của Go">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#EFF6FF;strokeColor=#2563EB;" vertex="1" parent="1">
+            <mxGeometry x="312" y="132" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_03" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#03 · 01&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Cơ Chế Nội Tạng Của defer: Từ Heap Allocation Đế...&lt;/b&gt;" link="data:page/id,p03" tooltip="Nhảy tới trang: 01 - Cơ Chế Nội Tạng Của defer: Từ Heap Allocation Đế...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#EFF6FF;strokeColor=#2563EB;" vertex="1" parent="1">
+            <mxGeometry x="584" y="132" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_04" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#04 · 01&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Giải Phẫu Bộ Nhớ Dưới Tầng Runtime (runtime.iface)&lt;/b&gt;" link="data:page/id,p04" tooltip="Nhảy tới trang: 01 - Giải Phẫu Bộ Nhớ Dưới Tầng Runtime (runtime.iface)">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#EFF6FF;strokeColor=#2563EB;" vertex="1" parent="1">
+            <mxGeometry x="856" y="132" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_05" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#05 · 02&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Thế Giới Ngầm Của //go:... — Tương Đương attribu...&lt;/b&gt;" link="data:page/id,p05" tooltip="Nhảy tới trang: 02 - Thế Giới Ngầm Của //go:... — Tương Đương attribu...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#ECFDF5;strokeColor=#059669;" vertex="1" parent="1">
+            <mxGeometry x="40" y="238" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_06" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#06 · 03&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Kiến Trúc Bộ Nhớ Của Go: Contiguous Stack &amp; TCMa...&lt;/b&gt;" link="data:page/id,p06" tooltip="Nhảy tới trang: 03 - Kiến Trúc Bộ Nhớ Của Go: Contiguous Stack &amp; TCMa...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#ECFDF5;strokeColor=#059669;" vertex="1" parent="1">
+            <mxGeometry x="312" y="238" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_07" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#07 · 03&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;5 Kịch Bản Kinh Điển Khiến Biến Bị Đẩy Lên Heap...&lt;/b&gt;" link="data:page/id,p07" tooltip="Nhảy tới trang: 03 - 5 Kịch Bản Kinh Điển Khiến Biến Bị Đẩy Lên Heap...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#ECFDF5;strokeColor=#059669;" vertex="1" parent="1">
+            <mxGeometry x="584" y="238" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_08" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#08 · 03&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Quy tắc 2: Chuyển unsafe.Pointer sang uintptr (C...&lt;/b&gt;" link="data:page/id,p08" tooltip="Nhảy tới trang: 03 - Quy tắc 2: Chuyển unsafe.Pointer sang uintptr (C...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#ECFDF5;strokeColor=#059669;" vertex="1" parent="1">
+            <mxGeometry x="856" y="238" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_09" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#09 · 04&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Cạm Bẫy Chia Sẻ Mảng Nền &amp; Biểu Thức Full Slice...&lt;/b&gt;" link="data:page/id,p09" tooltip="Nhảy tới trang: 04 - Cạm Bẫy Chia Sẻ Mảng Nền &amp; Biểu Thức Full Slice...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#FFFBEB;strokeColor=#D97706;" vertex="1" parent="1">
+            <mxGeometry x="40" y="344" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_10" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#10 · 04&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Kiến Trúc Bảng Băm Của Go: Từ hmap (8-item Bucke...&lt;/b&gt;" link="data:page/id,p10" tooltip="Nhảy tới trang: 04 - Kiến Trúc Bảng Băm Của Go: Từ hmap (8-item Bucke...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#FFFBEB;strokeColor=#D97706;" vertex="1" parent="1">
+            <mxGeometry x="312" y="344" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_11" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#11 · 04&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Cấu trúc bảng itab — Trái tim của Đa hình động (...&lt;/b&gt;" link="data:page/id,p11" tooltip="Nhảy tới trang: 04 - Cấu trúc bảng itab — Trái tim của Đa hình động (...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#FFFBEB;strokeColor=#D97706;" vertex="1" parent="1">
+            <mxGeometry x="584" y="344" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_12" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#12 · 05&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Giải Phẫu Bộ Lập Lịch GMP Scheduler (src/runtime...&lt;/b&gt;" link="data:page/id,p12" tooltip="Nhảy tới trang: 05 - Giải Phẫu Bộ Lập Lịch GMP Scheduler (src/runtime...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#FFFBEB;strokeColor=#D97706;" vertex="1" parent="1">
+            <mxGeometry x="856" y="344" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_13" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#13 · 05&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Cấu Trúc Bộ Nhớ Của runtime.hchan (src/runtime/c...&lt;/b&gt;" link="data:page/id,p13" tooltip="Nhảy tới trang: 05 - Cấu Trúc Bộ Nhớ Của runtime.hchan (src/runtime/c...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#F5F3FF;strokeColor=#7C3AED;" vertex="1" parent="1">
+            <mxGeometry x="40" y="450" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_14" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#14 · 05&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Giải Phẫu sync.Mutex: Normal Mode vs Starvation...&lt;/b&gt;" link="data:page/id,p14" tooltip="Nhảy tới trang: 05 - Giải Phẫu sync.Mutex: Normal Mode vs Starvation...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#F5F3FF;strokeColor=#7C3AED;" vertex="1" parent="1">
+            <mxGeometry x="312" y="450" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_15" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#15 · 06&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Bản Đồ 15 Cạm Bẫy Chết Người Trên Môi Trường Pro...&lt;/b&gt;" link="data:page/id,p15" tooltip="Nhảy tới trang: 06 - Bản Đồ 15 Cạm Bẫy Chết Người Trên Môi Trường Pro...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#F5F3FF;strokeColor=#7C3AED;" vertex="1" parent="1">
+            <mxGeometry x="584" y="450" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_16" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#16 · 07&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Lộ Trình Sách Kinh Điển Gối Đầu Giường Cho Kỹ Sư...&lt;/b&gt;" link="data:page/id,p16" tooltip="Nhảy tới trang: 07 - Lộ Trình Sách Kinh Điển Gối Đầu Giường Cho Kỹ Sư...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#F5F3FF;strokeColor=#7C3AED;" vertex="1" parent="1">
+            <mxGeometry x="856" y="450" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p01" name="00 - Bản Đồ Tri Thức (Map of Content - MOC)">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Root" value="Go Mastery Handbook" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="701" width="164" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="M1" value="1. 25 Từ Khóa &amp;amp; Predeclared&lt;br&gt;• 25 Keywords bất biến&lt;br&gt;• defer LIFO &amp;amp; Argument Evaluation&lt;br&gt;• switch tự break &amp;amp; fallthrough&lt;br&gt;• range loop capture Go 1.22+&lt;br&gt;• iota bitmask &amp;amp; Untyped Constants&lt;br&gt;• Typed nil interface != nil" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="308" y="132" width="260" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="M2" value="2. Compiler Directives &amp;amp; Cú Pháp Ẩn&lt;br&gt;• go:noinline &amp;amp; go:nosplit&lt;br&gt;• go:noescape &amp;amp; go:linkname&lt;br&gt;• go:embed &amp;amp; go:generate&lt;br&gt;• Blank identifier _ compile-time check&lt;br&gt;• Struct Tags &amp;amp; Reflection&lt;br&gt;• Generics ~T underlying type" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="308" y="375" width="260" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="M3" value="3. Bộ Nhớ, Con Trỏ &amp;amp; Escape Analysis&lt;br&gt;• Contiguous Goroutine Stack 2KB+&lt;br&gt;• TCMalloc Heap: mspan, mcache, mcentral, mheap&lt;br&gt;• Escape Analysis (-gcflags=-m)&lt;br&gt;• *T vs unsafe.Pointer vs uintptr&lt;br&gt;• Struct Padding &amp;amp; Pointer-free GC scan&lt;br&gt;• Zero-Copy string va byte slice" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="308" y="618" width="260" height="214" as="geometry" />
+        </mxCell>
+        <mxCell id="M4" value="4. Cấu Trúc Dữ Liệu Nội Tạng&lt;br&gt;• Slice runtime.slice &amp;amp; Backing Array&lt;br&gt;• Full Slice Expression a low:high:max&lt;br&gt;• Map runtime.hmap &amp;amp; SwissTable Go 1.24+&lt;br&gt;• Fatal concurrent map read/write&lt;br&gt;• Interface iface vs eface &amp;amp; itab" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="308" y="880" width="260" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="M5" value="5. Concurrency &amp;amp; GMP Scheduler&lt;br&gt;• Mô hình G - M - P &amp;amp; Work-stealing&lt;br&gt;• Preemption bất đồng bộ SIGURG&lt;br&gt;• Channel runtime.hchan &amp;amp; State Table&lt;br&gt;• select, context.Context &amp;amp; errgroup&lt;br&gt;• sync.Mutex Normal vs Starvation mode" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="308" y="1123" width="260" height="214" as="geometry" />
+        </mxCell>
+        <mxCell id="M6" value="6. Cạm Bẫy &amp;amp; Best Practices&lt;br&gt;• Top 15 cạm bẫy 100 Go Mistakes&lt;br&gt;• Goroutine leak &amp;amp; time.After leak&lt;br&gt;• defer trong vòng lặp &amp;amp; copylocks&lt;br&gt;• HTTP Keep-Alive body drain&lt;br&gt;• Uber &amp;amp; Google Go Style Guide" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="308" y="1385" width="260" height="176" as="geometry" />
+        </mxCell>
+        <mxCell id="Root-M1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.143;exitDx=0;exitDy=0;entryX=0;entryY=0.503;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="M1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="236" y="709" />
+              <mxPoint x="236" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Root-M2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.286;exitDx=0;exitDy=0;entryX=0;entryY=0.503;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="M2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="256" y="717" />
+              <mxPoint x="256" y="473" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Root-M3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.429;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="M3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Root-M4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.571;exitDx=0;exitDy=0;entryX=0;entryY=0.503;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="M4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="276" y="733" />
+              <mxPoint x="276" y="978" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Root-M5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.714;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="M5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="256" y="741" />
+              <mxPoint x="256" y="1230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Root-M6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.857;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="M6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="236" y="749" />
+              <mxPoint x="236" y="1473" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;00 - Bản Đồ Tri Thức (Map of Content - MOC)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 2/17] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="670" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (3/17) →&lt;/b&gt;" link="data:page/id,p02" tooltip="Chuyển tới: 01 - Triết Lý Tối Giản: 25 Từ Khóa Bất Biến Của Go">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="900" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p02" name="01 - Triết Lý Tối Giản: 25 Từ Khóa Bất Biến Của Go">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Root" value="25 Từ Khóa Duy Nhất Của Go" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="403" width="215" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="G1" value="1. Khai Báo &amp;amp; Tổ Chức (6)&lt;br&gt;package, import, const, var, type, func" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="339" y="132" width="260" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="G2" value="2. Cấu Trúc Phức Hợp (3)&lt;br&gt;struct, interface, map" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="339" y="261" width="200" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="G3" value="3. Điều Khiển Luồng &amp;amp; Rẽ Nhánh (11)&lt;br&gt;if, else, switch, case, default, fallthrough&lt;br&gt;for, range, break, continue, goto" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="339" y="371" width="260" height="119" as="geometry" />
+        </mxCell>
+        <mxCell id="G4" value="4. Quản Lý Hàm &amp;amp; Vòng Đời (2)&lt;br&gt;return, defer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="339" y="538" width="236" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="G5" value="5. Lập Trình Đồng Thời CSP (3)&lt;br&gt;go, chan, select" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="339" y="648" width="244" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="Root-G1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.161;exitDx=0;exitDy=0;entryX=0;entryY=0.506;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="G1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="287" y="412" />
+              <mxPoint x="287" y="173" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Root-G2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.339;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="G2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="307" y="422" />
+              <mxPoint x="307" y="292" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Root-G3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.504;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="G3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Root-G4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.661;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="G4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="307" y="440" />
+              <mxPoint x="307" y="569" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Root-G5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.839;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="G5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="287" y="450" />
+              <mxPoint x="287" y="679" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;01 - Triết Lý Tối Giản: 25 Từ Khóa Bất Biến Của Go&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 3/17] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="670" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (4/17) →&lt;/b&gt;" link="data:page/id,p03" tooltip="Chuyển tới: 01 - Cơ Chế Nội Tạng Của defer: Từ Heap Allocation Đế...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="900" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p03" name="01 - Cơ Chế Nội Tạng Của defer: Từ Heap Allocation Đế...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Caller" value="Hàm Gọi (Caller)" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};rounded=1;arcSize=10;size=44;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;" vertex="1" parent="1">
+          <mxGeometry x="40" y="132" width="138.46" height="510" as="geometry" />
+        </mxCell>
+        <mxCell id="Func" value="Hàm Hiện Tại (foo)" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};rounded=1;arcSize=10;size=44;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;" vertex="1" parent="1">
+          <mxGeometry x="252.25" y="132" width="153.99" height="510" as="geometry" />
+        </mxCell>
+        <mxCell id="DeferStack" value="Ngăn Xếp _defer (LIFO)" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};rounded=1;arcSize=10;size=44;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;" vertex="1" parent="1">
+          <mxGeometry x="600.5" y="132" width="185.12" height="510" as="geometry" />
+        </mxCell>
+        <mxCell id="msg1" value="Gọi foo()" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#475569;fontColor=#0F172A;fontSize=12;labelBackgroundColor=none;fontFamily=Inter;strokeWidth=1.5;" edge="1" parent="1" source="Caller" target="Func">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="219.23" y="221" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note" value="1. Gặp dòng defer f1(x)&lt;br&gt;Đánh giá giá trị của x NGAY LẬP TỨC!" style="shape=note;size=10;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=12;fillColor=#FFF9DB;strokeColor=#E9D58A;fontColor=#1B1F24;fontFamily=Inter;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="205.6" y="243" width="247.28" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="msg2" value="Push f1(giá_trị_của_x_lúc_đó)" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#475569;fontColor=#0F172A;fontSize=12;labelBackgroundColor=none;fontFamily=Inter;strokeWidth=1.5;" edge="1" parent="1" source="Func" target="DeferStack">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="511.15" y="324" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note_2" value="2. Gặp dòng defer f2()&lt;br&gt;Đẩy tiếp vào đỉnh Stack" style="shape=note;size=10;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=12;fillColor=#FFF9DB;strokeColor=#E9D58A;fontColor=#1B1F24;fontFamily=Inter;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="247.86" y="346" width="162.75" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="msg3" value="Push f2()" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#475569;fontColor=#0F172A;fontSize=12;labelBackgroundColor=none;fontFamily=Inter;strokeWidth=1.5;" edge="1" parent="1" source="Func" target="DeferStack">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="511.15" y="427" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note_3" value="3. Gặp lệnh return expr&lt;br&gt;Bước 3a - Gán kết quả = expr" style="shape=note;size=10;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=12;fillColor=#FFF9DB;strokeColor=#E9D58A;fontColor=#1B1F24;fontFamily=Inter;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="232.15" y="449" width="194.18" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="msg4" value="Bước 3b - Pop và chạy f2()" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#475569;fontColor=#0F172A;fontSize=12;labelBackgroundColor=none;fontFamily=Inter;strokeWidth=1.5;" edge="1" parent="1" source="Func" target="DeferStack">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="511.15" y="530" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg5" value="Bước 3c - Pop và chạy f1() (có thể sửa biến return có tên!)" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#475569;fontColor=#0F172A;fontSize=12;labelBackgroundColor=none;fontFamily=Inter;strokeWidth=1.5;" edge="1" parent="1" source="Func" target="DeferStack">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="511.15" y="569" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg6" value="Bước 3d - Thực sự RET về Caller" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#475569;fontColor=#0F172A;fontSize=12;labelBackgroundColor=none;fontFamily=Inter;strokeWidth=1.5;" edge="1" parent="1" source="Func" target="Caller">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="219.23" y="608" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;01 - Cơ Chế Nội Tạng Của defer: Từ Heap Allocation Đế...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 4/17] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="670" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (5/17) →&lt;/b&gt;" link="data:page/id,p04" tooltip="Chuyển tới: 01 - Giải Phẫu Bộ Nhớ Dưới Tầng Runtime (runtime.iface)">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="900" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p04" name="01 - Giải Phẫu Bộ Nhớ Dưới Tầng Runtime (runtime.iface)">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="S1" value="1. Interface nil thực sự (return nil)" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="60" y="132" width="216" height="232" as="geometry" />
+        </mxCell>
+        <mxCell id="S2" value="2. Typed nil Interface (return err với var err *ValidationError = nil)" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="412" width="256" height="238" as="geometry" />
+        </mxCell>
+        <mxCell id="I1_Tab" value="tab = 0x0 (nil)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E4620;strokeColor=#4CAF50;fontColor=#FFFFFF;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S1">
+          <mxGeometry x="28" y="48" width="160" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="I1_Data" value="data = 0x0 (nil)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E4620;strokeColor=#4CAF50;fontColor=#FFFFFF;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S1">
+          <mxGeometry x="28" y="148" width="160" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="I2_Tab" value="tab = 0x4b8a20&lt;br&gt;(Type: *ValidationError)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#5C1A1A;strokeColor=#F44336;fontColor=#FFFFFF;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S2">
+          <mxGeometry x="28" y="48" width="200" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="I2_Data" value="data = 0x0 (nil)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E4620;strokeColor=#4CAF50;fontColor=#FFFFFF;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S2">
+          <mxGeometry x="48" y="154" width="160" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;01 - Giải Phẫu Bộ Nhớ Dưới Tầng Runtime (runtime.iface)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 5/17] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="670" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (6/17) →&lt;/b&gt;" link="data:page/id,p05" tooltip="Chuyển tới: 02 - Thế Giới Ngầm Của //go:... — Tương Đương attribu...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="900" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p05" name="02 - Thế Giới Ngầm Của //go:... — Tương Đương attribu...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Root" value="Chỉ Thị //go:... &amp;amp; Cú Pháp Ẩn" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="365" width="236" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="G1" value="1. Điều Khiển Mã Máy &amp;amp; Stack&lt;br&gt;• go:noinline (Cấm inline hàm)&lt;br&gt;• go:nosplit (Tắt kiểm tra tràn Stack)&lt;br&gt;• go:norace (Bỏ qua ThreadSanitizer)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="360" y="132" width="260" height="138" as="geometry" />
+        </mxCell>
+        <mxCell id="G2" value="2. Tối Ưu Bộ Nhớ &amp;amp; Escape Analysis&lt;br&gt;• go:noescape (Cam kết không đẩy lên Heap)&lt;br&gt;• go:uintptrescapes (Cảnh báo uintptr giữ con trỏ)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF1F2;strokeColor=#E11D48;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="360" y="318" width="260" height="138" as="geometry" />
+        </mxCell>
+        <mxCell id="G3" value="3. Liên Kết &amp;amp; Đóng Gói Binary&lt;br&gt;• go:linkname (Xuyên thủng biên giới package)&lt;br&gt;• go:embed (Nhúng tài nguyên tĩnh vào binary)&lt;br&gt;• go:build (Điều kiện biên dịch đa nền tảng)&lt;br&gt;• go:generate (Tự động sinh mã nguồn)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="360" y="504" width="260" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="G4" value="4. Cú Pháp Đặc Biệt Ngôn Ngữ&lt;br&gt;• Blank identifier _ (Kiểm tra interface tĩnh)&lt;br&gt;• Struct Tags (Siêu dữ liệu Reflection)&lt;br&gt;• Type Switch v.(type)&lt;br&gt;• Generics ~T (Underlying type)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="360" y="747" width="260" height="157" as="geometry" />
+        </mxCell>
+        <mxCell id="Root-G1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.196;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="G1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="308" y="376" />
+              <mxPoint x="308" y="201" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Root-G2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.393;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="G2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Root-G3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.607;exitDx=0;exitDy=0;entryX=0;entryY=0.503;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="G3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="328" y="399" />
+              <mxPoint x="328" y="602" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Root-G4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.804;exitDx=0;exitDy=0;entryX=0;entryY=0.503;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="G4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="308" y="410" />
+              <mxPoint x="308" y="826" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;02 - Thế Giới Ngầm Của //go:... — Tương Đương attribu...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 6/17] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="670" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (7/17) →&lt;/b&gt;" link="data:page/id,p06" tooltip="Chuyển tới: 03 - Kiến Trúc Bộ Nhớ Của Go: Contiguous Stack &amp; TCMa...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="900" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p06" name="03 - Kiến Trúc Bộ Nhớ Của Go: Contiguous Stack &amp; TCMa...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="S1" value="1. Mỗi Goroutine (G)" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="141" width="316" height="157" as="geometry" />
+        </mxCell>
+        <mxCell id="S2" value="2. Bộ Cấp Phát Heap Phân Tầng (TCMalloc-style)" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="698" y="132" width="1342" height="176" as="geometry" />
+        </mxCell>
+        <mxCell id="Stack" value="Contiguous Stack (Bắt đầu 2KB)&lt;br&gt;Tự nhân đôi 4KB -&amp;gt; 8KB -&amp;gt; 16KB... (Tối đa 1GB trên 64-bit)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#059669;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S1">
+          <mxGeometry x="28" y="48" width="260" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="P" value="Logical Processor (P)&lt;br&gt;mcache (Per-P Local Cache - KHÔNG CẦN LOCK!)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S2">
+          <mxGeometry x="28" y="58" width="260" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="Central" value="mcentral (Shared Cache theo 68 Size Classes)&lt;br&gt;Cần Spinlock khi mcache hết chỗ" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S2">
+          <mxGeometry x="548" y="58" width="260" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="Heap" value="mheap (Global Page Allocator &amp;amp; OS Virtual Memory mmap)&lt;br&gt;Quản lý các mspan (Đơn vị trang 8KB) &amp;amp; Large Objects (&amp;gt;32KB)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S2">
+          <mxGeometry x="1054" y="48" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="Stack-P" value="Escape Analysis đẩy biến thoát" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;dashed=1;exitX=1;exitY=0.506;exitDx=0;exitDy=0;entryX=0;entryY=0.494;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Stack" target="P">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="361" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P-Central" value="Hết mspan cục bộ" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.494;exitDx=0;exitDy=0;entryX=0;entryY=0.494;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;verticalAlign=bottom;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="S2" source="P" target="Central">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Central-Heap" value="Hết trang rảnh" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.494;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;verticalAlign=bottom;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="S2" source="Central" target="Heap">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;03 - Kiến Trúc Bộ Nhớ Của Go: Contiguous Stack &amp; TCMa...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 7/17] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1790" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="1850" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (8/17) →&lt;/b&gt;" link="data:page/id,p07" tooltip="Chuyển tới: 03 - 5 Kịch Bản Kinh Điển Khiến Biến Bị Đẩy Lên Heap...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="1850" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="2020" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p07" name="03 - 5 Kịch Bản Kinh Điển Khiến Biến Bị Đẩy Lên Heap...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Var" value="Biến cục bộ trong hàm" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="159" width="179" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="Check" value="Trình biên dịch&lt;br&gt;kiểm tra Escape&lt;br&gt;Analysis" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="295" y="132" width="170" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="Heap" value="Cấp phát trên HEAP&lt;br&gt;(Tốn chi phí GC)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="833" y="148" width="160" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="Stack" value="Cấp phát trên STACK&lt;br&gt;(Tự giải phóng tức thì - 0 GC)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="833" y="280" width="244" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="Var-Check" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Var" target="Check">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Check-Heap" value="1. Trả về con trỏ (&amp;amp;x) ra khỏi hàm" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.145;exitDx=0;exitDy=0;entryX=0;entryY=0.161;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Check" target="Heap">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="497" y="148" />
+              <mxPoint x="497" y="91" />
+              <mxPoint x="801" y="91" />
+              <mxPoint x="801" y="158" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Check-Heap_2" value="2. Gán vào Interface (fmt.Println, any)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.282;exitDx=0;exitDy=0;entryX=0;entryY=0.339;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Check" target="Heap">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="517" y="163" />
+              <mxPoint x="517" y="135" />
+              <mxPoint x="781" y="135" />
+              <mxPoint x="781" y="169" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Check-Heap_3" value="3. Closure / Goroutine bắt giữ biến" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.427;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Check" target="Heap">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Check-Heap_4" value="4. Slice quá lớn (&amp;gt;64KB) hoặc len là biến động" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.573;exitDx=0;exitDy=0;entryX=0;entryY=0.661;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Check" target="Heap">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="537" y="195" />
+              <mxPoint x="537" y="223" />
+              <mxPoint x="781" y="223" />
+              <mxPoint x="781" y="189" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Check-Heap_5" value="5. Lưu con trỏ vào Slice/Map/Channel" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.718;exitDx=0;exitDy=0;entryX=0;entryY=0.839;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Check" target="Heap">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="517" y="211" />
+              <mxPoint x="517" y="267" />
+              <mxPoint x="801" y="267" />
+              <mxPoint x="801" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Check-Stack" value="Chỉ dùng nội bộ &amp;amp; biết rõ kích thước" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.855;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Check" target="Stack">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="497" y="226" />
+              <mxPoint x="497" y="311" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;03 - 5 Kịch Bản Kinh Điển Khiến Biến Bị Đẩy Lên Heap...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 8/17] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="827" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="887" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (9/17) →&lt;/b&gt;" link="data:page/id,p08" tooltip="Chuyển tới: 03 - Quy tắc 2: Chuyển unsafe.Pointer sang uintptr (C...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="887" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="1057" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p08" name="03 - Quy tắc 2: Chuyển unsafe.Pointer sang uintptr (C...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Code" value="Mã Nguồn Go (SAI QUY TẮC)" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};rounded=1;arcSize=10;size=44;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;" vertex="1" parent="1">
+          <mxGeometry x="60" y="132" width="220" height="424" as="geometry" />
+        </mxCell>
+        <mxCell id="Runtime" value="Go Runtime / GC" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};rounded=1;arcSize=10;size=44;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;" vertex="1" parent="1">
+          <mxGeometry x="348.09" y="132" width="140.01" height="424" as="geometry" />
+        </mxCell>
+        <mxCell id="msg1" value="u := uintptr(unsafe.Pointer(&amp;amp;x))" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#475569;fontColor=#0F172A;fontSize=12;labelBackgroundColor=none;align=left;spacingLeft=4;fontFamily=Inter;strokeWidth=1.5;" edge="1" parent="1" source="Code" target="Code">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="221" />
+              <mxPoint x="200" y="247" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note" value="Lúc này không còn con trỏ *T hay unsafe.Pointer nào trỏ vào x!&lt;br&gt;Chỉ còn biến số nguyên u." style="shape=note;size=10;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=12;fillColor=#FFF9DB;strokeColor=#E9D58A;fontColor=#1B1F24;fontFamily=Inter;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="269" width="308.1" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="msg2" value="Goroutine gọi hàm làm tràn Stack 2KB -&amp;gt; Cấp phát Stack 4KB mới!&lt;br&gt;(Hoặc GC chạy chu kỳ quét và thu hồi x vì tưởng không ai giữ!)" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#475569;fontColor=#0F172A;fontSize=12;labelBackgroundColor=none;align=left;spacingLeft=4;fontFamily=Inter;strokeWidth=1.5;" edge="1" parent="1" source="Runtime" target="Runtime">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="448.1" y="367" />
+              <mxPoint x="448.1" y="393" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg3" value="p := (*int)(unsafe.Pointer(u))" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#475569;fontColor=#0F172A;fontSize=12;labelBackgroundColor=none;align=left;spacingLeft=4;fontFamily=Inter;strokeWidth=1.5;" edge="1" parent="1" source="Code" target="Code">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="432" />
+              <mxPoint x="200" y="458" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note_2" value="THẢM HỌA: u vẫn chứa địa chỉ CŨ đã bị giải phóng!&lt;br&gt;Ghi vào *p sẽ làm hỏng bộ nhớ (Memory Corruption)!" style="shape=note;size=10;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=12;fillColor=#FFF9DB;strokeColor=#E9D58A;fontColor=#1B1F24;fontFamily=Inter;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="480" width="260" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;03 - Quy tắc 2: Chuyển unsafe.Pointer sang uintptr (C...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 9/17] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="670" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (10/17) →&lt;/b&gt;" link="data:page/id,p09" tooltip="Chuyển tới: 04 - Cạm Bẫy Chia Sẻ Mảng Nền &amp; Biểu Thức Full Slice...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="900" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p09" name="04 - Cạm Bẫy Chia Sẻ Mảng Nền &amp; Biểu Thức Full Slice...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="S1" value="1. Trước khi append vào child (Cắt thường: child := parent 0..2)" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="132" width="316" height="369" as="geometry" />
+        </mxCell>
+        <mxCell id="S2" value="2. Giải pháp: Full Slice Expression (child := parent 0..2..2)" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="549" width="316" height="301" as="geometry" />
+        </mxCell>
+        <mxCell id="Arr1" value="Mảng nền chung (5 ô): 10 | 20 | 30 | _ | _" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S1">
+          <mxGeometry x="28" y="173" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="P1" value="parent (len=3, cap=5) -&amp;gt; Nhìn thấy 10, 20, 30" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S1">
+          <mxGeometry x="28" y="279" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="C1" value="child (len=2, cap=5) -&amp;gt; Nhìn thấy 10, 20, nhưng có quyền ghi tới ô 5 -&amp;gt; Ghi đè 30 thành 999!" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S1">
+          <mxGeometry x="28" y="48" width="260" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="Arr2" value="Mảng nền gốc: 10 | 20 | 30 | _ | _" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S2">
+          <mxGeometry x="28" y="48" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="C2" value="child (len=2, cap=2) -&amp;gt; Bị KHÓA cap=2!&lt;br&gt;Khi append(child, 999), vì len==cap nên BẮT BUỘC cấp phát mảng nền mới!" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S2">
+          <mxGeometry x="28" y="154" width="260" height="119" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;04 - Cạm Bẫy Chia Sẻ Mảng Nền &amp; Biểu Thức Full Slice...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 10/17] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="670" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (11/17) →&lt;/b&gt;" link="data:page/id,p10" tooltip="Chuyển tới: 04 - Kiến Trúc Bảng Băm Của Go: Từ hmap (8-item Bucke...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="900" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p10" name="04 - Kiến Trúc Bảng Băm Của Go: Từ hmap (8-item Bucke...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="BMap" value="Cấu trúc Bucket Go Map (Xếp liền K trước, V sau để triệt tiêu Padding)" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="132" width="924" height="138" as="geometry" />
+        </mxCell>
+        <mxCell id="TH" value="tophash 8 x uint8&lt;br&gt;(8 bytes metadata)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="BMap">
+          <mxGeometry x="28" y="48" width="160" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="Keys" value="8 Keys liên tiếp&lt;br&gt;(K0 | K1 | ... | K7)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="BMap">
+          <mxGeometry x="256" y="48" width="172" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="Vals" value="8 Values liên tiếp&lt;br&gt;(V0 | V1 | ... | V7)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="BMap">
+          <mxGeometry x="496" y="48" width="172" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="Overflow" value="Con trỏ overflow&lt;br&gt;(Bucket tràn)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="BMap">
+          <mxGeometry x="736" y="48" width="160" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="TH-Keys" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="BMap" source="TH" target="Keys">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Keys-Vals" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="BMap" source="Keys" target="Vals">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Vals-Overflow" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="BMap" source="Vals" target="Overflow">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;04 - Kiến Trúc Bảng Băm Của Go: Từ hmap (8-item Bucke...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 11/17] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="714" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="774" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (12/17) →&lt;/b&gt;" link="data:page/id,p11" tooltip="Chuyển tới: 04 - Cấu trúc bảng itab — Trái tim của Đa hình động (...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="774" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="944" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p11" name="04 - Cấu trúc bảng itab — Trái tim của Đa hình động (...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="S1" value="Biến r io.Reader = f (với f là *os.File)" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="132" width="580" height="344" as="geometry" />
+        </mxCell>
+        <mxCell id="Iface" value="runtime.iface (16B)&lt;br&gt;• tab ---&amp;gt; itab&lt;br&gt;• data ---&amp;gt; os.File" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S1">
+          <mxGeometry x="102" y="48" width="164" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="Itab" value="runtime.itab (Cached toàn cục)&lt;br&gt;• inter: io.Reader&lt;br&gt;• _type: os.File&lt;br&gt;• hash: 0x8f3a1204&lt;br&gt;• fun 0: 0x49a120 (os.File).Read" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S1">
+          <mxGeometry x="28" y="197" width="258" height="119" as="geometry" />
+        </mxCell>
+        <mxCell id="Data" value="Đối tượng os.File trên Heap" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S1">
+          <mxGeometry x="330" y="197" width="222" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="Iface-Itab" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.335;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="S1" source="Iface" target="Itab">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Iface-Data" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.671;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="S1" source="Iface" target="Data">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="212" y="139" />
+              <mxPoint x="441" y="139" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;04 - Cấu trúc bảng itab — Trái tim của Đa hình động (...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 12/17] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="670" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (13/17) →&lt;/b&gt;" link="data:page/id,p12" tooltip="Chuyển tới: 05 - Giải Phẫu Bộ Lập Lịch GMP Scheduler (src/runtime...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="900" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p12" name="05 - Giải Phẫu Bộ Lập Lịch GMP Scheduler (src/runtime...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="S1" value="1. Tầng Ứng Dụng (Goroutines - G)" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="365" y="132" width="676" height="377" as="geometry" />
+        </mxCell>
+        <mxCell id="S2" value="2. Tầng Ngữ Cảnh Logic (Processors - P, số lượng = GOMAXPROCS)" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="441" y="693" width="420" height="138" as="geometry" />
+        </mxCell>
+        <mxCell id="S3" value="3. Tầng Luồng Hệ Điều Hành (Machines - M / OS Threads)" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="917" width="855" height="138" as="geometry" />
+        </mxCell>
+        <mxCell id="GRQ" value="Global Run Queue (GRQ)&lt;br&gt;Hàng đợi toàn cục (Bảo vệ bởi Mutex)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S1">
+          <mxGeometry x="39" y="268" width="260" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="LRQ1" value="Local Run Queue P0 (Tối đa 256 G)&lt;br&gt;(G2 | G3 | G4) + runnext: G1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S1">
+          <mxGeometry x="292" y="48" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="LRQ2" value="Local Run Queue P1 (Đang rỗi!)&lt;br&gt;Steal 50% từ P0!" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S1">
+          <mxGeometry x="343" y="278" width="244" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="P0" value="Processor P0&lt;br&gt;(Giữ mcache + LRQ)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S2">
+          <mxGeometry x="28" y="48" width="160" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="P1" value="Processor P1&lt;br&gt;(Giữ mcache + LRQ)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S2">
+          <mxGeometry x="232" y="48" width="160" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="M0" value="OS Thread M0 (Đang chạy G1)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S3">
+          <mxGeometry x="332" y="48" width="222" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="M1" value="OS Thread M1 (Đang tìm việc)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S3">
+          <mxGeometry x="598" y="48" width="229" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="M2" value="OS Thread M2 (Đang bị khóa Blocking Syscall cùng G9!)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="S3">
+          <mxGeometry x="28" y="48" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="GRQ-P0" value="Mỗi 61 ticks lấy 1 G" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;dashed=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.669;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="GRQ" target="P0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="534" y="546" />
+              <mxPoint x="576" y="546" />
+              <mxPoint x="576" y="688" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LRQ1-P0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.331;exitY=1;exitDx=0;exitDy=0;entryX=0.331;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="LRQ1" target="P0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="743" y="252" />
+              <mxPoint x="393" y="252" />
+              <mxPoint x="393" y="644" />
+              <mxPoint x="522" y="644" />
+              <mxPoint x="522" y="688" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LRQ2-P1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="LRQ2" target="P1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="830" y="546" />
+              <mxPoint x="753" y="546" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LRQ1-LRQ2" value="Work Stealing (Lấy nửa số G)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;dashed=1;exitX=0.665;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="S1" source="LRQ1" target="LRQ2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P0-M0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=none;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="P0" target="M0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="549" y="868" />
+              <mxPoint x="483" y="868" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P1-M1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=none;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.502;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="P1" target="M1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="753" y="912" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;05 - Giải Phẫu Bộ Lập Lịch GMP Scheduler (src/runtime...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 13/17] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="791" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="851" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (14/17) →&lt;/b&gt;" link="data:page/id,p13" tooltip="Chuyển tới: 05 - Cấu Trúc Bộ Nhớ Của runtime.hchan (src/runtime/c...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="851" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="1021" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p13" name="05 - Cấu Trúc Bộ Nhớ Của runtime.hchan (src/runtime/c...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="HChan" value="Cấu trúc runtime.hchan (Bảo vệ bởi hchan.lock)" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="132" width="563" height="597" as="geometry" />
+        </mxCell>
+        <mxCell id="SendQ" value="sendq (Danh sách sudog)&lt;br&gt;Các Goroutine đang chờ GỬI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="HChan">
+          <mxGeometry x="138" y="48" width="215" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="Buf" value="buf (Ring Buffer tuần hoàn)&lt;br&gt;( 0 | 1 | 2 | 3 )&lt;br&gt;sendx / recvx" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="HChan">
+          <mxGeometry x="255" y="268" width="222" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="RecvQ" value="recvq (Danh sách sudog)&lt;br&gt;Các Goroutine đang chờ NHẬN" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="HChan">
+          <mxGeometry x="136" y="507" width="222" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="SendQ-Buf" value="Đẩy dữ liệu khi có chỗ" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.67;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="HChan" source="SendQ" target="Buf">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="282" y="120" />
+              <mxPoint x="366" y="120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Buf-RecvQ" value="Lấy dữ liệu FIFO" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.667;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="HChan" source="Buf" target="RecvQ">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="366" y="449" />
+              <mxPoint x="284" y="449" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SendQ-RecvQ" value="DIRECT STACK-TO-STACK COPY (Khi recvq đang có người chờ sẵn)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;dashed=1;exitX=0.335;exitY=1;exitDx=0;exitDy=0;entryX=0.333;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="HChan" source="SendQ" target="RecvQ">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;05 - Cấu Trúc Bộ Nhớ Của runtime.hchan (src/runtime/c...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 14/17] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="670" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (15/17) →&lt;/b&gt;" link="data:page/id,p14" tooltip="Chuyển tới: 05 - Giải Phẫu sync.Mutex: Normal Mode vs Starvation...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="900" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p14" name="05 - Giải Phẫu sync.Mutex: Normal Mode vs Starvation...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="STATE_START" value="Start" style="ellipse;rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#E7F6EC;strokeColor=#8BCB9F;fontColor=#1B1F24;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;" vertex="1" parent="1">
+          <mxGeometry x="40" y="132" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="NormalMode" value="NormalMode" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="231" y="366" width="160" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="StarvationMode" value="StarvationMode" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="244" y="136" width="160" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="STATE_START-NormalMode" value="Mặc định (Tối ưu Throughput)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="STATE_START" target="NormalMode">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="110" y="322" />
+              <mxPoint x="271" y="322" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NormalMode-StarvationMode" value="Có 1 Goroutine trong hàng đợi phải chờ quá 1ms" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.331;entryY=1;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="NormalMode" target="StarvationMode">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="311" y="224" />
+              <mxPoint x="297" y="224" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="StarvationMode-NormalMode" value="Hàng đợi hết người chờ HOẶC chờ dưới 1ms" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.669;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="StarvationMode" target="NormalMode">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;05 - Giải Phẫu sync.Mutex: Normal Mode vs Starvation...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 15/17] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="670" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (16/17) →&lt;/b&gt;" link="data:page/id,p15" tooltip="Chuyển tới: 06 - Bản Đồ 15 Cạm Bẫy Chết Người Trên Môi Trường Pro...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="900" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p15" name="06 - Bản Đồ 15 Cạm Bẫy Chết Người Trên Môi Trường Pro...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Root" value="Top 15 Cạm Bẫy Go Trên Production" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="432" width="260" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="G1" value="1. Hệ Thống Kiểu &amp;amp; Bộ Nhớ (1-5)&lt;br&gt;• 1. Typed nil interface != nil&lt;br&gt;• 2. Sub-slice giữ chặt mảng 10MB&lt;br&gt;• 3. Append làm hỏng mảng nền chung&lt;br&gt;• 4. Variable Shadowing với :=&lt;br&gt;• 5. Duyệt range copy giá trị &amp;amp; UTF-8" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="384" y="132" width="260" height="176" as="geometry" />
+        </mxCell>
+        <mxCell id="G2" value="2. Quản Lý Tài Nguyên &amp;amp; Defer (6-9)&lt;br&gt;• 6. defer bên trong vòng lặp for&lt;br&gt;• 7. time.After rò rỉ Timer trong select&lt;br&gt;• 8. Quên Drain HTTP Response Body&lt;br&gt;• 9. defer đánh giá đối số ngay lập tức" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="384" y="356" width="260" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="G3" value="3. Đồng Thời &amp;amp; Đa Luồng (10-13)&lt;br&gt;• 10. Goroutine Leak do Unbuffered Chan&lt;br&gt;• 11. Copy nhầm sync.Mutex theo giá trị&lt;br&gt;• 12. Concurrent Map Read/Write Fatal&lt;br&gt;• 13. Data Race &amp;amp; Lầm tưởng Atomic" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="384" y="599" width="260" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="G4" value="4. Thư Viện Chuẩn &amp;amp; JSON (14-15)&lt;br&gt;• 14. JSON unmarshal int64 thành float64&lt;br&gt;• 15. sql.DB Connection Pool &amp;amp; time.Time" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="384" y="842" width="260" height="119" as="geometry" />
+        </mxCell>
+        <mxCell id="Root-G1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.196;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="G1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="332" y="443" />
+              <mxPoint x="332" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Root-G2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.393;exitDx=0;exitDy=0;entryX=0;entryY=0.503;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="G2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Root-G3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.607;exitDx=0;exitDy=0;entryX=0;entryY=0.503;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="G3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="352" y="466" />
+              <mxPoint x="352" y="697" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Root-G4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.804;exitDx=0;exitDy=0;entryX=0;entryY=0.504;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="G4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="332" y="477" />
+              <mxPoint x="332" y="902" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;06 - Bản Đồ 15 Cạm Bẫy Chết Người Trên Môi Trường Pro...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 16/17] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="670" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (17/17) →&lt;/b&gt;" link="data:page/id,p16" tooltip="Chuyển tới: 07 - Lộ Trình Sách Kinh Điển Gối Đầu Giường Cho Kỹ Sư...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="900" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p16" name="07 - Lộ Trình Sách Kinh Điển Gối Đầu Giường Cho Kỹ Sư...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="L1" value="Tầng 1: Nền Tảng Chuẩn Mực &amp;amp; Tư Duy Go&lt;br&gt;• The Go Programming Language (Donovan &amp;amp; Kernighan)&lt;br&gt;• Learning Go, 2nd Ed (Jon Bodner)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="132" width="260" height="138" as="geometry" />
+        </mxCell>
+        <mxCell id="L2" value="Tầng 2: Cạm Bẫy Sản Xuất &amp;amp; Thực Chiến&lt;br&gt;• 100 Go Mistakes and How to Avoid Them (Teiva Harsanyi)&lt;br&gt;• Effective Go &amp;amp; Google Go Style Guide" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="346" width="260" height="138" as="geometry" />
+        </mxCell>
+        <mxCell id="L3" value="Tầng 3: Lập Trình Đồng Thời &amp;amp; Hệ Phân Tán&lt;br&gt;• Concurrency in Go (Katherine Cox-Buday)&lt;br&gt;• Distributed Services with Go (Travis Jeffery)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="560" width="260" height="138" as="geometry" />
+        </mxCell>
+        <mxCell id="L4" value="Tầng 4: Tối Ưu Hóa Cấp Thấp &amp;amp; Nội Tạng Runtime&lt;br&gt;• Efficient Go: Data-Driven Performance Optimization (Bartłomiej Płóciennik)&lt;br&gt;• Go Internals / Under the Hood (Changkun Ou)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="774" width="260" height="157" as="geometry" />
+        </mxCell>
+        <mxCell id="L1-L2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="L1" target="L2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="L2-L3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="L2" target="L3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="L3-L4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="L3" target="L4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;07 - Lộ Trình Sách Kinh Điển Gối Đầu Giường Cho Kỹ Sư...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 17/17] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="670" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;↺ Quay Lại Trang Đầu&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Chuyển tới: 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="900" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

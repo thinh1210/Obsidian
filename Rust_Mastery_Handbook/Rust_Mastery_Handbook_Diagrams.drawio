@@ -1,0 +1,948 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="draw.io" agent="drawio-mcp" version="24.0.0" pages="14">
+  <diagram id="p00_hub" name="00 - TỔNG QUAN &amp; MỤC LỤC">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1180" pageHeight="860" math="0" shadow="0" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hdr_page_title" value="&lt;b&gt;Rust Systems &amp; Embedded — MỤC LỤC BIỂU ĐỒ (13 trang chi tiết)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 1/14] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="830" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Obsidian)&lt;/b&gt;" link="obsidian://open?vault=Obsidian&amp;file=Vault_Diagrams_Overview" tooltip="Mở Vault_Diagrams_Overview.md trong Obsidian">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="890" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (2/14) →&lt;/b&gt;" link="data:page/id,p01" tooltip="Mở trang đầu tiên: 00 - Bản Đồ Tri Thức (Map of Content - MOC)">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="890" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="1060" height="4" as="geometry" />
+        </mxCell>
+        <UserObject id="hub_card_01" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#01 · 00&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Bản Đồ Tri Thức (Map of Content - MOC)&lt;/b&gt;" link="data:page/id,p01" tooltip="Nhảy tới trang: 00 - Bản Đồ Tri Thức (Map of Content - MOC)">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#EFF6FF;strokeColor=#2563EB;" vertex="1" parent="1">
+            <mxGeometry x="40" y="132" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_02" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#02 · 01&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Cơ Chế Edition Của Rust: Tiến Hóa Không Phá Vỡ T...&lt;/b&gt;" link="data:page/id,p02" tooltip="Nhảy tới trang: 01 - Cơ Chế Edition Của Rust: Tiến Hóa Không Phá Vỡ T...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#EFF6FF;strokeColor=#2563EB;" vertex="1" parent="1">
+            <mxGeometry x="312" y="132" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_03" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#03 · 01&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Đối Chiếu Triết Lý Thiết Kế Sâu Sắc: C/C++ vs Rust&lt;/b&gt;" link="data:page/id,p03" tooltip="Nhảy tới trang: 01 - Đối Chiếu Triết Lý Thiết Kế Sâu Sắc: C/C++ vs Rust">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#EFF6FF;strokeColor=#2563EB;" vertex="1" parent="1">
+            <mxGeometry x="584" y="132" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_04" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#04 · 02&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Kiến Trúc Thuộc Tính Trong Rust: Outer (#[...])...&lt;/b&gt;" link="data:page/id,p04" tooltip="Nhảy tới trang: 02 - Kiến Trúc Thuộc Tính Trong Rust: Outer (#[...])...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#EFF6FF;strokeColor=#2563EB;" vertex="1" parent="1">
+            <mxGeometry x="856" y="132" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_05" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#05 · 03&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Bản Chất Cấp Phần Cứng Của Ownership: Move vs Co...&lt;/b&gt;" link="data:page/id,p05" tooltip="Nhảy tới trang: 03 - Bản Chất Cấp Phần Cứng Của Ownership: Move vs Co...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#ECFDF5;strokeColor=#059669;" vertex="1" parent="1">
+            <mxGeometry x="40" y="238" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_06" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#06 · 03&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Smart Pointers &amp; Interior Mutability: Đột Biến N...&lt;/b&gt;" link="data:page/id,p06" tooltip="Nhảy tới trang: 03 - Smart Pointers &amp; Interior Mutability: Đột Biến N...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#ECFDF5;strokeColor=#059669;" vertex="1" parent="1">
+            <mxGeometry x="312" y="238" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_07" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#07 · 03&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Giải Mã Pin&amp;lt;P&amp;gt; &amp; Unpin: Cấu Trúc Tự Tham Chiếu (...&lt;/b&gt;" link="data:page/id,p07" tooltip="Nhảy tới trang: 03 - Giải Mã Pin&lt;P&gt; &amp; Unpin: Cấu Trúc Tự Tham Chiếu (...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#ECFDF5;strokeColor=#059669;" vertex="1" parent="1">
+            <mxGeometry x="584" y="238" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_08" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#08 · 04&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Bí Mật Của #[repr(Rust)]: Tự Động Đảo Trường Tri...&lt;/b&gt;" link="data:page/id,p08" tooltip="Nhảy tới trang: 04 - Bí Mật Của #[repr(Rust)]: Tự Động Đảo Trường Tri...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#ECFDF5;strokeColor=#059669;" vertex="1" parent="1">
+            <mxGeometry x="856" y="238" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_09" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#09 · 04&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Giải Phẫu Fat Pointers (Con Trỏ Béo 16 Bytes Trê...&lt;/b&gt;" link="data:page/id,p09" tooltip="Nhảy tới trang: 04 - Giải Phẫu Fat Pointers (Con Trỏ Béo 16 Bytes Trê...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#FFFBEB;strokeColor=#D97706;" vertex="1" parent="1">
+            <mxGeometry x="40" y="344" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_10" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#10 · 05&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Năm Siêu Năng Lực Của Khối unsafe &amp; Triết Lý Đón...&lt;/b&gt;" link="data:page/id,p10" tooltip="Nhảy tới trang: 05 - Năm Siêu Năng Lực Của Khối unsafe &amp; Triết Lý Đón...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#FFFBEB;strokeColor=#D97706;" vertex="1" parent="1">
+            <mxGeometry x="312" y="344" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_11" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#11 · 06&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Atomics &amp; 5 Mức Memory Ordering (Rust Atomics an...&lt;/b&gt;" link="data:page/id,p11" tooltip="Nhảy tới trang: 06 - Atomics &amp; 5 Mức Memory Ordering (Rust Atomics an...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#FFFBEB;strokeColor=#D97706;" vertex="1" parent="1">
+            <mxGeometry x="584" y="344" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_12" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#12 · 06&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Giải Phẫu Async/Await Trong Rust: Stackless Stat...&lt;/b&gt;" link="data:page/id,p12" tooltip="Nhảy tới trang: 06 - Giải Phẫu Async/Await Trong Rust: Stackless Stat...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#FFFBEB;strokeColor=#D97706;" vertex="1" parent="1">
+            <mxGeometry x="856" y="344" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="hub_card_13" label="&lt;font style=&quot;font-size:11px;color:#475569;&quot;&gt;&lt;b&gt;#13 · 07&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;b&gt;Lộ Trình Đọc Sách Kinh Điển Cho Kỹ Sư Hệ Thống &amp;...&lt;/b&gt;" link="data:page/id,p13" tooltip="Nhảy tới trang: 07 - Lộ Trình Đọc Sách Kinh Điển Cho Kỹ Sư Hệ Thống &amp;...">
+          <mxCell style="rounded=1;arcSize=12;shadow=1;strokeWidth=1.5;spacing=8;fontFamily=Inter;fontSize=12;fontColor=#0F172A;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#F5F3FF;strokeColor=#7C3AED;" vertex="1" parent="1">
+            <mxGeometry x="40" y="450" width="250" height="84" as="geometry" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p01" name="00 - Bản Đồ Tri Thức (Map of Content - MOC)">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Root" value="Rust Mastery Handbook" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="682" width="179" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="M1" value="1. Từ Khóa &amp;amp; Tiến Hóa Edition&lt;br&gt;• Strict &amp;amp; Contextual Keywords&lt;br&gt;• Edition 2015, 2018, 2021, 2024&lt;br&gt;• Data (struct/enum) vs Behavior (trait)&lt;br&gt;• Zero-cost Option/Result thay NULL&lt;br&gt;• Raw pointers &amp;amp;raw const / &amp;amp;raw mut" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="323" y="132" width="260" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="M2" value="2. Attributes &amp;amp; Macros&lt;br&gt;• repr(C, transparent, packed, align)&lt;br&gt;• inline, cold, track_caller&lt;br&gt;• Bare-metal: no_std, no_mangle, link_section&lt;br&gt;• Declarative macro_rules! vs Proc Macros&lt;br&gt;• Compiler Built-in Macros" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="323" y="375" width="260" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="M3" value="3. Ownership, Lifetimes &amp;amp; Pinning&lt;br&gt;• Move vs Copy vs Clone&lt;br&gt;• Aliasing XOR Mutability (&amp;amp;T vs &amp;amp;mut T)&lt;br&gt;• Variance, HRTB for 'a &amp;amp; NLL&lt;br&gt;• Interior Mutability: UnsafeCell, Cell, RefCell&lt;br&gt;• Self-referential Structs &amp;amp; Pin" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="323" y="618" width="260" height="176" as="geometry" />
+        </mxCell>
+        <mxCell id="M4" value="4. Memory Layout &amp;amp; Trait Objects&lt;br&gt;• repr(Rust) Automatic Field Reordering&lt;br&gt;• Niche Optimization: Option &amp;amp;T = 8 bytes&lt;br&gt;• Fat Pointers: slice &amp;amp; dyn Trait (16 bytes)&lt;br&gt;• Monomorphization vs Dynamic vtable" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="323" y="842" width="260" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="M5" value="5. Unsafe Rust, FFI &amp;amp; Embedded&lt;br&gt;• 5 Siêu năng lực của khối unsafe&lt;br&gt;• Stacked/Tree Borrows &amp;amp; Miri UB Checker&lt;br&gt;• MaybeUninit thay mem::uninitialized&lt;br&gt;• read_volatile / write_volatile &amp;amp; MMIO&lt;br&gt;• core::arch::asm! &amp;amp; extern C FFI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF1F2;strokeColor=#E11D48;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="323" y="1085" width="260" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="M6" value="6. Concurrency &amp;amp; Stackless Async&lt;br&gt;• Marker Traits Send &amp;amp; Sync&lt;br&gt;• Atomics &amp;amp; 5 mức Memory Ordering&lt;br&gt;• Async/Await Stackless State Machine&lt;br&gt;• Bare-metal Async Executor (Embassy)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="323" y="1328" width="260" height="157" as="geometry" />
+        </mxCell>
+        <mxCell id="Root-M1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.143;exitDx=0;exitDy=0;entryX=0;entryY=0.503;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="M1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="251" y="690" />
+              <mxPoint x="251" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Root-M2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.286;exitDx=0;exitDy=0;entryX=0;entryY=0.503;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="M2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="271" y="698" />
+              <mxPoint x="271" y="473" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Root-M3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.429;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="M3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Root-M4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.571;exitDx=0;exitDy=0;entryX=0;entryY=0.503;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="M4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="291" y="714" />
+              <mxPoint x="291" y="940" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Root-M5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.714;exitDx=0;exitDy=0;entryX=0;entryY=0.503;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="M5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="271" y="722" />
+              <mxPoint x="271" y="1183" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Root-M6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.857;exitDx=0;exitDy=0;entryX=0;entryY=0.503;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="M6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="251" y="730" />
+              <mxPoint x="251" y="1407" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;00 - Bản Đồ Tri Thức (Map of Content - MOC)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 2/14] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="670" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (3/14) →&lt;/b&gt;" link="data:page/id,p02" tooltip="Chuyển tới: 01 - Cơ Chế Edition Của Rust: Tiến Hóa Không Phá Vỡ T...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="900" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p02" name="01 - Cơ Chế Edition Của Rust: Tiến Hóa Không Phá Vỡ T...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="E2015" value="Rust 2015 (1.0)&lt;br&gt;• Nền tảng Ownership &amp;amp; Borrow&lt;br&gt;• 35 Strict Keywords cơ bản" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="160" width="236" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="E2018" value="Rust 2018 (1.31)&lt;br&gt;• Thăng cấp async, await, dyn&lt;br&gt;• Non-Lexical Lifetimes (NLL)&lt;br&gt;• Module system mới" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="352" y="151" width="236" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="E2021" value="Rust 2021 (1.56)&lt;br&gt;• Disjoint Capture trong Closure&lt;br&gt;• IntoIterator cho mảng cố định&lt;br&gt;• Chuẩn hóa panic!()" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF1F2;strokeColor=#E11D48;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="664" y="151" width="258" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="E2024" value="Rust 2024 (1.85+)&lt;br&gt;• Bảo lưu từ khóa gen (Generators)&lt;br&gt;• Chuẩn hóa &amp;amp;raw const / &amp;amp;raw mut&lt;br&gt;• unsafe extern &amp;amp; unsafe(no_mangle)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="998" y="132" width="260" height="138" as="geometry" />
+        </mxCell>
+        <mxCell id="E2015-E2018" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.506;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="E2015" target="E2018">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E2018-E2021" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="E2018" target="E2021">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E2021-E2024" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="E2021" target="E2024">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;01 - Cơ Chế Edition Của Rust: Tiến Hóa Không Phá Vỡ T...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 3/14] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1008" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="1068" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (4/14) →&lt;/b&gt;" link="data:page/id,p03" tooltip="Chuyển tới: 01 - Đối Chiếu Triết Lý Thiết Kế Sâu Sắc: C/C++ vs Rust">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="1068" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="1238" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p03" name="01 - Đối Chiếu Triết Lý Thiết Kế Sâu Sắc: C/C++ vs Rust">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="CPP" value="Mô hình C / C++ Truyền thống" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="142" width="316" height="475" as="geometry" />
+        </mxCell>
+        <mxCell id="RUST" value="Mô hình Hệ thống Hiện đại của Rust" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="698" y="132" width="316" height="513" as="geometry" />
+        </mxCell>
+        <mxCell id="C1" value="Mặc định Mutable&lt;br&gt;(Thêm const khi cần khóa)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="CPP">
+          <mxGeometry x="80" y="48" width="208" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="C2" value="Con trỏ có thể NULL&lt;br&gt;(Tỷ đô thiệt hại do Segfault)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="CPP">
+          <mxGeometry x="52" y="154" width="236" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="C3" value="Gộp chung Data + Behavior + Kế thừa&lt;br&gt;(class, virtual, Diamond Problem)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="CPP">
+          <mxGeometry x="28" y="260" width="260" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="C4" value="Quản lý lỗi bằng mã trả về int&lt;br&gt;hoặc Exception Unwinding ngầm" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF1F2;strokeColor=#E11D48;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="CPP">
+          <mxGeometry x="44" y="385" width="244" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="R1" value="Mặc định Immutable&lt;br&gt;(Khai báo mut tường minh)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="RUST">
+          <mxGeometry x="28" y="48" width="208" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="R2" value="Không tồn tại NULL ở Safe Rust&lt;br&gt;(Dùng Option T kết hợp Niche Optimization)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="RUST">
+          <mxGeometry x="28" y="154" width="260" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="R3" value="Tách bạch Data (struct/enum)&lt;br&gt;và Behavior (trait) - Composition over Inheritance" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="RUST">
+          <mxGeometry x="28" y="279" width="260" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="R4" value="Xử lý lỗi đại số tường minh&lt;br&gt;(Result T, E + Toán tử ? + must_use)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF1F2;strokeColor=#E11D48;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="RUST">
+          <mxGeometry x="28" y="404" width="260" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="C1-R1" value="Đảo ngược an toàn" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="C1" target="R1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="393" y="221" />
+              <mxPoint x="393" y="211" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="C2-R2" value="Triệt tiêu ở mức Type System" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.506;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="C2" target="R2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="693" y="327" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="C3-R3" value="Đơn giản hóa bố cục bộ nhớ" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;dashed=1;exitX=1;exitY=0.506;exitDx=0;exitDy=0;entryX=0;entryY=0.506;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="C3" target="R3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="361" y="443" />
+              <mxPoint x="649" y="443" />
+              <mxPoint x="649" y="452" />
+              <mxPoint x="693" y="452" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="C4-R4" value="Không thể phớt lờ lỗi" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.506;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="C4" target="R4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="649" y="558" />
+              <mxPoint x="649" y="577" />
+              <mxPoint x="693" y="577" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;01 - Đối Chiếu Triết Lý Thiết Kế Sâu Sắc: C/C++ vs Rust&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 4/14] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="764" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="824" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (5/14) →&lt;/b&gt;" link="data:page/id,p04" tooltip="Chuyển tới: 02 - Kiến Trúc Thuộc Tính Trong Rust: Outer (#[...])...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="824" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="994" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p04" name="02 - Kiến Trúc Thuộc Tính Trong Rust: Outer (#[...])...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ATTR" value="Hệ Thống Attributes Trong Rust (Outer &amp;amp; Inner)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="357" y="132" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="REPR" value="1. Biểu Diễn Bộ Nhớ repr(...)&lt;br&gt;• repr(C), repr(transparent)&lt;br&gt;• repr(packed), repr(align(N))&lt;br&gt;• repr(u8 / i32) cho Enum" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="278" width="244" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="CODEGEN" value="2. Tối Ưu Codegen &amp;amp; Nhánh&lt;br&gt;• inline, inline(always / never)&lt;br&gt;• cold (Branch prediction)&lt;br&gt;• track_caller, target_feature" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="332" y="278" width="258" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="LINKER" value="3. Linker &amp;amp; Bare-metal Embedded&lt;br&gt;• no_std, no_main&lt;br&gt;• no_mangle / unsafe(no_mangle)&lt;br&gt;• link_section, used, panic_handler" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="638" y="278" width="260" height="119" as="geometry" />
+        </mxCell>
+        <mxCell id="DIAG" value="4. Chẩn Đoán, An Toàn &amp;amp; Điều Kiện&lt;br&gt;• must_use, non_exhaustive&lt;br&gt;• allow / warn / deny / forbid&lt;br&gt;• cfg(...) &amp;amp; cfg_attr(...)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="946" y="278" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ATTR-REPR" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.2;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="ATTR" target="REPR">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="409" y="226" />
+              <mxPoint x="162" y="226" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ATTR-CODEGEN" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.4;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="ATTR" target="CODEGEN">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ATTR-LINKER" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.6;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="ATTR" target="LINKER">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="513" y="246" />
+              <mxPoint x="768" y="246" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ATTR-DIAG" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.8;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="ATTR" target="DIAG">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="565" y="226" />
+              <mxPoint x="1076" y="226" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;02 - Kiến Trúc Thuộc Tính Trong Rust: Outer (#[...])...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 5/14] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="956" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="1016" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (6/14) →&lt;/b&gt;" link="data:page/id,p05" tooltip="Chuyển tới: 03 - Bản Chất Cấp Phần Cứng Của Ownership: Move vs Co...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="1016" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="1186" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p05" name="03 - Bản Chất Cấp Phần Cứng Của Ownership: Move vs Co...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Stack_S1" value="Biến s1 trên Stack (ptr, len=5, cap=5)" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};rounded=1;arcSize=10;size=44;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;" vertex="1" parent="1">
+          <mxGeometry x="56.17" y="132" width="220" height="406" as="geometry" />
+        </mxCell>
+        <mxCell id="Heap" value="Vùng nhớ Heap (hello)" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};rounded=1;arcSize=10;size=44;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;" vertex="1" parent="1">
+          <mxGeometry x="316.17" y="132" width="176.57" height="406" as="geometry" />
+        </mxCell>
+        <mxCell id="Stack_S2" value="Biến s2 trên Stack (ptr, len=5, cap=5)" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};rounded=1;arcSize=10;size=44;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;" vertex="1" parent="1">
+          <mxGeometry x="532.74" y="132" width="220" height="406" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="1. let s1 = String::from(&quot;hello&quot;)" style="shape=note;size=10;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=12;fillColor=#FFF9DB;strokeColor=#E9D58A;fontColor=#1B1F24;fontFamily=Inter;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="136.17" y="204" width="298.28" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="msg1" value="Sở hữu độc quyền vùng nhớ" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#475569;fontColor=#0F172A;fontSize=12;labelBackgroundColor=none;fontFamily=Inter;strokeWidth=1.5;" edge="1" parent="1" source="Stack_S1" target="Heap">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="285.31" y="268" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note_2" value="2. let s2 = s1 (MOVE: Chỉ copy 24 bytes trên Stack)" style="shape=note;size=10;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=12;fillColor=#FFF9DB;strokeColor=#E9D58A;fontColor=#1B1F24;fontFamily=Inter;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="136.17" y="290" width="536.57" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="msg2" value="Sao chép nông (memcpy 24B: ptr, len, cap)" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#475569;fontColor=#0F172A;fontSize=12;labelBackgroundColor=none;fontFamily=Inter;strokeWidth=1.5;" edge="1" parent="1" source="Stack_S1" target="Stack_S2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="404.45" y="354" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note_3" value="Trình biên dịch đánh dấu s1 ĐÃ CHẾT!&lt;br&gt;Cấm truy cập s1, KHÔNG gọi drop(s1)" style="shape=note;size=10;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=12;fillColor=#FFF9DB;strokeColor=#E9D58A;fontColor=#1B1F24;fontFamily=Inter;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="376" width="252.35" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="msg3" value="s2 trở thành chủ sở hữu duy nhất" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#475569;fontColor=#0F172A;fontSize=12;labelBackgroundColor=none;fontFamily=Inter;strokeWidth=1.5;" edge="1" parent="1" source="Stack_S2" target="Heap">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="523.6" y="457" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note_4" value="3. Kết thúc scope: Chỉ gọi drop(s2) -&amp;gt; free(Heap) đúng 1 lần!" style="shape=note;size=10;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=12;fillColor=#FFF9DB;strokeColor=#E9D58A;fontColor=#1B1F24;fontFamily=Inter;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="374.45" y="479" width="298.28" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;03 - Bản Chất Cấp Phần Cứng Của Ownership: Move vs Co...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 6/14] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="670" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (7/14) →&lt;/b&gt;" link="data:page/id,p06" tooltip="Chuyển tới: 03 - Smart Pointers &amp; Interior Mutability: Đột Biến N...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="900" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p06" name="03 - Smart Pointers &amp; Interior Mutability: Đột Biến N...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="UC" value="UnsafeCell(T)&lt;br&gt;(Nguyên thủy duy nhất tắt Immutability Optimization của LLVM)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="346" y="132" width="260" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="ST" value="Đơn luồng (Single-threaded: !Sync)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="303" y="289" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="MT" value="Đa luồng (Multi-threaded: Send + Sync)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="711" y="289" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="CELL" value="Cell(T)&lt;br&gt;• Zero overhead (0 byte phụ phí)&lt;br&gt;• Di chuyển/Copy giá trị ra vào&lt;br&gt;• Không bao giờ panic!" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF1F2;strokeColor=#E11D48;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="435" width="258" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="REFCELL" value="RefCell(T)&lt;br&gt;• Kiểm tra Borrow lúc Runtime (tốn 8B counter)&lt;br&gt;• Trả về Ref(T) / RefMut(T)&lt;br&gt;• Panic nếu vi phạm Aliasing XOR Mutability" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF1F2;strokeColor=#E11D48;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="346" y="435" width="260" height="138" as="geometry" />
+        </mxCell>
+        <mxCell id="ATOMIC" value="AtomicUsize / AtomicPtr...&lt;br&gt;• Lệnh phần cứng CPU nguyên tử&lt;br&gt;• Lock-free" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="654" y="435" width="244" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="MUTEX" value="Mutex(T) &amp;amp; RwLock(T)&lt;br&gt;• Khóa bảo vệ chính dữ liệu T bên trong!&lt;br&gt;• Không thể truy cập T nếu chưa .lock()" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="946" y="435" width="260" height="119" as="geometry" />
+        </mxCell>
+        <mxCell id="ONCELOCK" value="OnceLock(T) / LazyLock(T)&lt;br&gt;• Khởi tạo an toàn đúng 1 lần duy nhất" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1254" y="435" width="260" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="UC-ST" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.335;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="UC" target="ST">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UC-MT" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.665;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="UC" target="MT">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="519" y="245" />
+              <mxPoint x="841" y="245" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ST-CELL" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.335;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="ST" target="CELL">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="390" y="383" />
+              <mxPoint x="169" y="383" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ST-REFCELL" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.665;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="ST" target="REFCELL">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MT-ATOMIC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="MT" target="ATOMIC">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MT-MUTEX" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="MT" target="MUTEX">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="841" y="403" />
+              <mxPoint x="1076" y="403" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MT-ONCELOCK" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="MT" target="ONCELOCK">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="906" y="383" />
+              <mxPoint x="1384" y="383" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;03 - Smart Pointers &amp; Interior Mutability: Đột Biến N...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 7/14] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1264" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="1324" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (8/14) →&lt;/b&gt;" link="data:page/id,p07" tooltip="Chuyển tới: 03 - Giải Mã Pin&lt;P&gt; &amp; Unpin: Cấu Trúc Tự Tham Chiếu (...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="1324" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="1494" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p07" name="03 - Giải Mã Pin&lt;P&gt; &amp; Unpin: Cấu Trúc Tự Tham Chiếu (...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="BeforeMove" value="1. Trước khi bị Move (Địa chỉ 0x1000)" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="95" y="454" width="338" height="358" as="geometry" />
+        </mxCell>
+        <mxCell id="AfterMove" value="2. Sau khi bị Move sang biến mới (Địa chỉ 0x2000) - THẢM HỌA!" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="132" width="504" height="138" as="geometry" />
+        </mxCell>
+        <mxCell id="D1" value="data: 64 bytes u8&lt;br&gt;(Tại 0x1000)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="BeforeMove">
+          <mxGeometry x="150" y="268" width="160" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="P1" value="slice_ptr: *const u8&lt;br&gt;(Giá trị = 0x1000)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="BeforeMove">
+          <mxGeometry x="117" y="48" width="172" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="D2" value="data: 64 bytes u8&lt;br&gt;(Tại 0x2000)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="AfterMove">
+          <mxGeometry x="28" y="48" width="160" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="P2" value="slice_ptr: *const u8&lt;br&gt;(Vẫn giữ giá trị cũ = 0x1000!)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="AfterMove">
+          <mxGeometry x="232" y="48" width="244" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="P1-D1" value="Trỏ đúng vào chính mình" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.331;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="BeforeMove" source="P1" target="D1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P2-D1" value="Trỏ về địa chỉ cũ 0x1000 đã bị hủy!" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;dashed=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.662;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="P2" target="D1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="394" y="664" />
+              <mxPoint x="351" y="664" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;03 - Giải Mã Pin&amp;lt;P&amp;gt; &amp; Unpin: Cấu Trúc Tự Tham Chiếu (...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 8/14] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="670" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (9/14) →&lt;/b&gt;" link="data:page/id,p08" tooltip="Chuyển tới: 04 - Bí Mật Của #[repr(Rust)]: Tự Động Đảo Trường Tri...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="900" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p08" name="04 - Bí Mật Của #[repr(Rust)]: Tự Động Đảo Trường Tri...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="C_Layout" value="1. repr(C) Struct (Giữ nguyên thứ tự khai báo -&amp;gt; Tốn 24 Bytes)" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="132" width="1166" height="132" as="geometry" />
+        </mxCell>
+        <mxCell id="Rust_Layout" value="2. repr(Rust) Mặc định (Tự động đảo trường -&amp;gt; Chỉ tốn 16 Bytes!)" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="167" y="312" width="912" height="132" as="geometry" />
+        </mxCell>
+        <mxCell id="CA" value="a: u8 (1B)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="C_Layout">
+          <mxGeometry x="28" y="48" width="160" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="CP1" value="Padding (7B lãng phí)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="C_Layout">
+          <mxGeometry x="256" y="48" width="179" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="CB" value="b: u64 (8B)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="C_Layout">
+          <mxGeometry x="503" y="48" width="160" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="CC" value="c: u8 (1B)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="C_Layout">
+          <mxGeometry x="731" y="48" width="160" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="CP2" value="Padding (7B lãng phí)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="C_Layout">
+          <mxGeometry x="959" y="48" width="179" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="RB" value="b: u64 (Offset 0..8)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="Rust_Layout">
+          <mxGeometry x="28" y="48" width="172" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="RA" value="a: u8 (Offset 8)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="Rust_Layout">
+          <mxGeometry x="268" y="48" width="160" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="RC" value="c: u8 (Offset 9)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="Rust_Layout">
+          <mxGeometry x="496" y="48" width="160" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="RP" value="Padding (6B cuối)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="Rust_Layout">
+          <mxGeometry x="724" y="48" width="160" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="CA-CP1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="C_Layout" source="CA" target="CP1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CP1-CB" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="C_Layout" source="CP1" target="CB">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CB-CC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="C_Layout" source="CB" target="CC">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CC-CP2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="C_Layout" source="CC" target="CP2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RB-RA" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="Rust_Layout" source="RB" target="RA">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RA-RC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="Rust_Layout" source="RA" target="RC">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RC-RP" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="Rust_Layout" source="RC" target="RP">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;04 - Bí Mật Của #[repr(Rust)]: Tự Động Đảo Trường Tri...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 9/14] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="956" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="1016" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (10/14) →&lt;/b&gt;" link="data:page/id,p09" tooltip="Chuyển tới: 04 - Giải Phẫu Fat Pointers (Con Trỏ Béo 16 Bytes Trê...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="1016" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="1186" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p09" name="04 - Giải Phẫu Fat Pointers (Con Trỏ Béo 16 Bytes Trê...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SliceFatPtr" value="1. Slice Fat Pointer: &amp;amp;str hoặc slice u8 (16 Bytes)" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="228" y="135" width="316" height="287" as="geometry" />
+        </mxCell>
+        <mxCell id="TraitFatPtr" value="2. Trait Object Fat Pointer: &amp;amp;dyn Sensor (16 Bytes)" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="592" y="132" width="316" height="287" as="geometry" />
+        </mxCell>
+        <mxCell id="VtableMemory" value="Bảng Hàm Ảo Tĩnh (vtable) trong .rodata" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="598" width="1419" height="138" as="geometry" />
+        </mxCell>
+        <mxCell id="SP_Data" value="Word 0 (8B): data_ptr&lt;br&gt;Trỏ tới phần tử đầu tiên trong RAM/Flash" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="SliceFatPtr">
+          <mxGeometry x="28" y="48" width="260" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="SP_Len" value="Word 1 (8B): len (usize)&lt;br&gt;Số lượng phần tử hiện tại" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="SliceFatPtr">
+          <mxGeometry x="54" y="197" width="208" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="TP_Data" value="Word 0 (8B): data_ptr&lt;br&gt;Trỏ tới dữ liệu của Struct cụ thể" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="TraitFatPtr">
+          <mxGeometry x="28" y="48" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="TP_Vtable" value="Word 1 (8B): vtable_ptr&lt;br&gt;Trỏ tới bảng hàm ảo tĩnh trong .rodata" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="TraitFatPtr">
+          <mxGeometry x="28" y="178" width="260" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="VT1" value="drop_in_place: fn(*mut ())" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="VtableMemory">
+          <mxGeometry x="332" y="51" width="215" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="VT2" value="size: usize (Kích thước của Struct)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="VtableMemory">
+          <mxGeometry x="591" y="48" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="VT3" value="align: usize (Độ căn chỉnh của Struct)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="VtableMemory">
+          <mxGeometry x="28" y="48" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="VT4" value="method_1: fn(*const ()) -&amp;gt; f32" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="VtableMemory">
+          <mxGeometry x="895" y="51" width="244" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="VT5" value="method_2: fn(*mut (), u8)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="VtableMemory">
+          <mxGeometry x="1183" y="51" width="208" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="SP_Data-SP_Len" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="SliceFatPtr" source="SP_Data" target="SP_Len">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TP_Data-TP_Vtable" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="TraitFatPtr" source="TP_Data" target="TP_Vtable">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TP_Vtable-VtableMemory" value="Trỏ cố định tới" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="TP_Vtable" target="VtableMemory">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;04 - Giải Phẫu Fat Pointers (Con Trỏ Béo 16 Bytes Trê...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 10/14] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1209" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="1269" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (11/14) →&lt;/b&gt;" link="data:page/id,p10" tooltip="Chuyển tới: 05 - Năm Siêu Năng Lực Của Khối unsafe &amp; Triết Lý Đón...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="1269" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="1439" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p10" name="05 - Năm Siêu Năng Lực Của Khối unsafe &amp; Triết Lý Đón...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Root" value="5 Siêu Năng Lực Của Khối unsafe" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="450" width="251" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="S1" value="1. Giải tham chiếu Raw Pointers&lt;br&gt;• const T và mut T&lt;br&gt;• Có thể null, unaligned, dangling" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="375" y="132" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="S2" value="2. Gọi hàm hoặc phương thức unsafe&lt;br&gt;• unsafe fn / extern C fn&lt;br&gt;• intrinsics, SIMD, syscalls" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="375" y="280" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="S3" value="3. Truy cập hoặc sửa biến static mut&lt;br&gt;• Biến toàn cục khả biến&lt;br&gt;• Nguy cơ Data Race nếu đa luồng" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="375" y="428" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="S4" value="4. Triển khai unsafe trait&lt;br&gt;• unsafe impl Send / Sync&lt;br&gt;• GlobalAlloc, Pod" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="375" y="576" width="215" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="S5" value="5. Truy cập trường của union&lt;br&gt;• Đọc vùng nhớ dùng chung&lt;br&gt;• Không có tag kiểm tra kiểu" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="375" y="705" width="229" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="Root-S1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.161;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="S1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="323" y="459" />
+              <mxPoint x="323" y="182" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Root-S2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.339;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="S2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="343" y="469" />
+              <mxPoint x="343" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Root-S3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="S3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Root-S4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.661;exitDx=0;exitDy=0;entryX=0;entryY=0.506;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="S4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="343" y="487" />
+              <mxPoint x="343" y="617" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Root-S5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.839;exitDx=0;exitDy=0;entryX=0;entryY=0.506;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="Root" target="S5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="323" y="497" />
+              <mxPoint x="323" y="746" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;05 - Năm Siêu Năng Lực Của Khối unsafe &amp; Triết Lý Đón...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 11/14] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="670" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (12/14) →&lt;/b&gt;" link="data:page/id,p11" tooltip="Chuyển tới: 06 - Atomics &amp; 5 Mức Memory Ordering (Rust Atomics an...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="900" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p11" name="06 - Atomics &amp; 5 Mức Memory Ordering (Rust Atomics an...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Core1" value="Thread A (Core 1 - Producer)" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};rounded=1;arcSize=10;size=44;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;" vertex="1" parent="1">
+          <mxGeometry x="41.66" y="132" width="219.37" height="324" as="geometry" />
+        </mxCell>
+        <mxCell id="RAM" value="Bộ Nhớ Chung" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};rounded=1;arcSize=10;size=44;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;" vertex="1" parent="1">
+          <mxGeometry x="553.33" y="132" width="125.99" height="324" as="geometry" />
+        </mxCell>
+        <mxCell id="Core2" value="Thread B (Core 2 - Consumer)" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};rounded=1;arcSize=10;size=44;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;" vertex="1" parent="1">
+          <mxGeometry x="933.01" y="132" width="220" height="324" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="1. Ghi dữ liệu thường (Non-atomic)&lt;br&gt;DATA = 42" style="shape=note;size=10;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=12;fillColor=#FFF9DB;strokeColor=#E9D58A;fontColor=#1B1F24;fontFamily=Inter;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="204" width="222.69" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="msg1" value="2. READY.store(true, Ordering::Release)&lt;br&gt;(Đảm bảo mọi lệnh đọc/ghi TRƯỚC đó không được trôi xuống dưới Release!)" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#475569;fontColor=#0F172A;fontSize=12;labelBackgroundColor=none;fontFamily=Inter;strokeWidth=1.5;" edge="1" parent="1" source="Core1" target="RAM">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="383.83" y="302" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg2" value="3. while !READY.load(Ordering::Acquire)&lt;br&gt;(Đảm bảo mọi lệnh đọc/ghi SAU đó không được trôi lên trên Acquire!)" style="html=1;verticalAlign=bottom;spacingBottom=2;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;endArrow=block;endFill=1;endSize=8;strokeColor=#475569;fontColor=#0F172A;fontSize=12;labelBackgroundColor=none;fontFamily=Inter;strokeWidth=1.5;" edge="1" parent="1" source="RAM" target="Core2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="829.66" y="358" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note_2" value="4. Quan hệ Happens-Before được thiết lập!&lt;br&gt;Core 2 đọc DATA chắc chắn 100% thấy giá trị 42!" style="shape=note;size=10;whiteSpace=wrap;html=1;align=left;spacingLeft=6;fontSize=12;fillColor=#FFF9DB;strokeColor=#E9D58A;fontColor=#1B1F24;fontFamily=Inter;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="913.01" y="380" width="260" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;06 - Atomics &amp; 5 Mức Memory Ordering (Rust Atomics an...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 12/14] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="923.01" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="983.01" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (13/14) →&lt;/b&gt;" link="data:page/id,p12" tooltip="Chuyển tới: 06 - Giải Phẫu Async/Await Trong Rust: Stackless Stat...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="983.01" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="1153.01" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p12" name="06 - Giải Phẫu Async/Await Trong Rust: Stackless Stat...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SourceCode" value="1. Mã nguồn Rust lập trình viên viết" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="132" width="316" height="233" as="geometry" />
+        </mxCell>
+        <mxCell id="CompilerTransform" value="2. Cấu trúc State Machine do rustc tự động sinh ra (Zero Heap!)" style="swimlane;startSize=32;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=13;fontStyle=1;fontFamily=Inter;rounded=1;arcSize=10;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="539" width="316" height="252" as="geometry" />
+        </mxCell>
+        <mxCell id="SC" value="async fn fetch_and_process(id: u32) -&amp;gt; u32&lt;br&gt;• Bước 1: let raw = read_adc(id).await&lt;br&gt;• Bước 2: let filtered = calibrate(raw).await&lt;br&gt;• Bước 3: return filtered * 2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="SourceCode">
+          <mxGeometry x="28" y="48" width="260" height="157" as="geometry" />
+        </mxCell>
+        <mxCell id="SM" value="enum FetchAndProcessFuture&lt;br&gt;• Trạng thái 0: Unresumed (id: u32)&lt;br&gt;• Trạng thái 1: WaitingOnReadAdc (fut1: ReadAdcFuture)&lt;br&gt;• Trạng thái 2: WaitingOnCalibrate (fut2: CalibrateFuture)&lt;br&gt;• Trạng thái 3: Completed" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="CompilerTransform">
+          <mxGeometry x="28" y="48" width="260" height="176" as="geometry" />
+        </mxCell>
+        <mxCell id="SourceCode-CompilerTransform" value="Biên dịch tĩnh lúc Compile" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="SourceCode" target="CompilerTransform">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;06 - Giải Phẫu Async/Await Trong Rust: Stackless Stat...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 13/14] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="670" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;Trang Kế Tiếp (14/14) →&lt;/b&gt;" link="data:page/id,p13" tooltip="Chuyển tới: 07 - Lộ Trình Đọc Sách Kinh Điển Cho Kỹ Sư Hệ Thống &amp;...">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="730" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="900" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p13" name="07 - Lộ Trình Đọc Sách Kinh Điển Cho Kỹ Sư Hệ Thống &amp;...">
+    <mxGraphModel adaptiveColors="auto" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="L1" value="Tầng 1: Nền Tảng Tư Duy Chuẩn&lt;br&gt;• The Rust Programming Language (Klabnik &amp;amp; Nichols)&lt;br&gt;• Programming Rust, 2nd Ed (Blandy, Orendorff, Tindall)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="141" width="260" height="119" as="geometry" />
+        </mxCell>
+        <mxCell id="L2" value="Tầng 2: Thiết Kế Hệ Thống Chuyên Sâu&lt;br&gt;• Rust for Rustaceans (Jon Gjengset)&lt;br&gt;• Effective Rust (David Drysdale)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="376" y="141" width="260" height="119" as="geometry" />
+        </mxCell>
+        <mxCell id="L3" value="Tầng 3: Unsafe, Concurrency &amp;amp; Cấp Thấp&lt;br&gt;• Rust Atomics and Locks (Mara Bos)&lt;br&gt;• The Rustonomicon (Official Dark Arts)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="712" y="132" width="260" height="138" as="geometry" />
+        </mxCell>
+        <mxCell id="L4" value="Tầng 4: Thực Chiến Nhúng &amp;amp; Kernel&lt;br&gt;• The Embedded Rust Book&lt;br&gt;• Rust for Linux Kernel Documentation" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=12;fontFamily=Inter;shadow=1;strokeWidth=1.5;spacing=4;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1048" y="151" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="L1-L2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.504;exitDx=0;exitDy=0;entryX=0;entryY=0.504;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="L1" target="L2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="L2-L3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.504;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="L2" target="L3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="L3-L4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;fontColor=#334155;fontSize=12;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;fontFamily=Inter;strokeWidth=1.5;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="L3" target="L4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_page_title" value="&lt;b&gt;07 - Lộ Trình Đọc Sách Kinh Điển Cho Kỹ Sư Hệ Thống &amp;...&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;font-weight:normal;&quot;&gt;[Trang 14/14] · Click nút bên phải để về Mục Lục hoặc sang Trang Kế Tiếp&lt;/font&gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=4;fontFamily=Inter;fontSize=17;fontColor=#0F172A;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1058" height="78" as="geometry" />
+        </mxCell>
+        <UserObject id="btn_home" label="&lt;b&gt;🏠 Về Trang Chủ (Mục Lục)&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Quay lại trang 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#1E293B;strokeColor=#0F172A;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="1118" y="18" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="btn_next" label="&lt;b&gt;↺ Quay Lại Trang Đầu&lt;/b&gt;" link="data:page/id,p00_hub" tooltip="Chuyển tới: 00 - TỔNG QUAN &amp; MỤC LỤC">
+          <mxCell style="rounded=1;arcSize=50;fillColor=#2563EB;strokeColor=#1D4ED8;fontColor=#FFFFFF;fontFamily=Inter;fontSize=12;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+            <mxGeometry x="1118" y="60" width="210" height="34" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="hdr_divider" value="" style="line;strokeWidth=1;fillColor=none;strokeColor=#CBD5E1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="108" width="1288" height="4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
