@@ -48,18 +48,18 @@ tags:
 
 ### 1.1. Bảng Cụm Từ Cửa Miệng (Spoken Chunks)
 
-| Cụm từ tự nhiên (Chunk) | Phiên âm IPA | Nghĩa tiếng Việt | Lưu ý giới từ / thì & Ví dụ nói nhanh |
-| :--- | :--- | :--- | :--- |
-| **hit the snooze button** | `/hɪt ðə snuːz ˈbʌt.ən/` | bấm nút tắt/hoãn báo thức ngủ thêm | Quá khứ của *hit* vẫn là **hit** (không có *hitted*).<br>*"I **hit** the snooze button three times this morning."* |
-| **sleep through my alarm** | `/sliːp θruː maɪ əˈlɑːm/` | ngủ quên không nghe tiếng chuông báo thức | Dùng giới từ **through**, quá khứ là **slept**.<br>*"I **slept through** my alarm and woke up at 8 AM."* |
-| **feel groggy** | `/fiːl ˈɡrɒɡ.i/` | cảm thấy ngái ngủ, lơ mơ chưa tỉnh táo | Đi với động từ chỉ cảm giác *feel* / *wake up*.<br>*"I always **feel** a bit **groggy** for the first ten minutes."* |
-| **get ready in a rush** | `/ɡet ˈred.i ɪn ə rʌʃ/` | sửa soạn vội vàng, cập rập | Cụm cố định **in a rush** (không dùng *on rush*).<br>*"I had to **get ready in a rush** because I woke up late."* |
-| **skip breakfast** | `/skɪp ˈbrek.fəst/` | bỏ bữa sáng | Không dùng mạo từ *the* trước *breakfast*.<br>*"I try not to **skip breakfast**, even when I'm busy."* |
-| **grab a quick bite (to eat)** | `/ɡræb ə kwɪk baɪt/` | ăn vội chút gì đó cho lót dạ | Rất tự nhiên thay cho *eat something fast*.<br>*"I just **grabbed a quick bite** on my way to class."* |
-| **brew a cup of coffee** | `/bruː ə kʌp əv ˈkɒf.i/` | pha một tách cà phê | Dùng cho cà phê/trà phin hoặc máy (*make* cũng được).<br>*"The first thing I do is **brew a cup of black coffee**."* |
-| **freshen up** | `/ˈfreʃ.ən ʌp/` | rửa mặt, đánh răng cho tỉnh táo/tươi tắn | Thay thế hay cho *wash my face and brush my teeth*.<br>*"I jumped out of bed and went straight to **freshen up**."* |
-| **rush out the door** | `/rʌʃ aʊt ðə dɔːr/` | lao vội ra khỏi cửa (kẻo muộn) | Giới từ **out (of) the door**.<br>*"I grabbed my backpack and **rushed out the door**."* |
-| **start the day off on the right foot** | `/stɑːt ðə deɪ ɒf ɒn ðə raɪt fʊt/` | khởi đầu ngày mới suôn sẻ, đúng nhịp | Thành ngữ dễ nhớ, dùng kết câu buổi sáng cực mượt.<br>*"A calm morning helps me **start the day off on the right foot**."* |
+| Cụm từ tự nhiên (Chunk)                 | Phiên âm IPA                       | Nghĩa tiếng Việt                          | Lưu ý giới từ / thì & Ví dụ nói nhanh                                                                                      |
+| :-------------------------------------- | :--------------------------------- | :---------------------------------------- | :------------------------------------------------------------------------------------------------------------------------- |
+| **hit the snooze button**               | `/hɪt ðə snuːz ˈbʌt.ən/`           | bấm nút tắt/hoãn báo thức ngủ thêm        | Quá khứ của *hit* vẫn là **hit** (không có *hitted*).<br>*"I **hit** the snooze button three times this morning."*         |
+| **sleep through my alarm**              | `/sliːp θruː maɪ əˈlɑːm/`          | ngủ quên không nghe tiếng chuông báo thức | Dùng giới từ **through**, quá khứ là **slept**.<br>*"I **slept through** my alarm and woke up at 8 AM."*                   |
+| **feel groggy**                         | `/fiːl ˈɡrɒɡ.i/`                   | cảm thấy ngái ngủ, lơ mơ chưa tỉnh táo    | Đi với động từ chỉ cảm giác *feel* / *wake up*.<br>*"I always **feel** a bit **groggy** for the first ten minutes."*       |
+| **get ready in a rush**                 | `/ɡet ˈred.i ɪn ə rʌʃ/`            | sửa soạn vội vàng, cập rập                | Cụm cố định **in a rush** (không dùng *on rush*).<br>*"I had to **get ready in a rush** because I woke up late."*          |
+| **skip breakfast**                      | `/skɪp ˈbrek.fəst/`                | bỏ bữa sáng                               | Không dùng mạo từ *the* trước *breakfast*.<br>*"I try not to **skip breakfast**, even when I'm busy."*                     |
+| **grab a quick bite (to eat)**          | `/ɡræb ə kwɪk baɪt/`               | ăn vội chút gì đó cho lót dạ              | Rất tự nhiên thay cho *eat something fast*.<br>*"I just **grabbed a quick bite** on my way to class."*                     |
+| **brew a cup of coffee**                | `/bruː ə kʌp əv ˈkɒf.i/`           | pha một tách cà phê                       | Dùng cho cà phê/trà phin hoặc máy (*make* cũng được).<br>*"The first thing I do is **brew a cup of black coffee**."*       |
+| **freshen up**                          | `/ˈfreʃ.ən ʌp/`                    | rửa mặt, đánh răng cho tỉnh táo/tươi tắn  | Thay thế hay cho *wash my face and brush my teeth*.<br>*"I jumped out of bed and went straight to **freshen up**."*        |
+| **rush out the door**                   | `/rʌʃ aʊt ðə dɔːr/`                | lao vội ra khỏi cửa (kẻo muộn)            | Giới từ **out (of) the door**.<br>*"I grabbed my backpack and **rushed out the door**."*                                   |
+| **start the day off on the right foot** | `/stɑːt ðə deɪ ɒf ɒn ðə raɪt fʊt/` | khởi đầu ngày mới suôn sẻ, đúng nhịp      | Thành ngữ dễ nhớ, dùng kết câu buổi sáng cực mượt.<br>*"A calm morning helps me **start the day off on the right foot**."* |
 
 ### 1.2. Đoạn Độc Thoại Mẫu "Think-Aloud"
 

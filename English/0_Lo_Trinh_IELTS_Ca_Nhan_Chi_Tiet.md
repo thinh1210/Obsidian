@@ -47,15 +47,15 @@ tags:
 
 ### 1. Phân Bổ Thời Gian Chuẩn Trong Tuần (Tổng = 480 phút = 8 giờ)
 
-| Ngày | Phiên 1 *(20p–25p)* | Phiên 2 *(30p–35p)* | Phiên 3 *(15p–20p)* | Tổng/Ngày |
-| :--- | :--- | :--- | :--- | :---: |
-| **Thứ 2** | **20p** Học Từ vựng *(Chủ đề A)* | **30p** Phản xạ Nói *(Q&A thường ngày + 4-3-2)* | **20p** Viết Câu Ngắn $\rightarrow$ Dài *(Speaking/T2)* | **70p** |
-| **Thứ 3** | **20p** **DOL Dictation** *(+ `Connect sound` / `Same accient`)* | **30p** Viết Câu Ngắn $\rightarrow$ Dài *(Task 1)* + Viết bài T1 + Checklist 4p | **20p** Học Từ vựng *(Chủ đề B)* | **70p** |
-| **Thứ 4** | **20p** Phản xạ tình huống đời sống *(`Daily_Life_Input`)* | **30p** Speaking Part 2 *(Khung 4 bước + Ghi âm 4-3-2 sửa lỗi)* | **20p** **DOL Dictation** + Ngữ pháp sửa lỗi | **70p** |
-| **Thứ 5** | **20p** Học Từ vựng *(Chủ đề C)* | **35p** Viết đoạn PEEL / Bài Task 2 + Checklist 4p | **15p** Phản xạ nhanh *Spoken Chunks* & *Think-Aloud* | **70p** |
-| **Thứ 6** | **20p** **DOL Dictation** + Ôn bẫy dịch thô | **30p** Speaking Mock *(Part 1–2–3 + Cụm câu giờ)* | **20p** Viết lại (*Rewrite*) các câu/bài đã sửa | **70p** |
-| **Thứ 7** | **25p** Ôn & Đặt câu với 3 Chủ đề Từ vựng tuần | **30p** Listening hoặc Reading chiến thuật *(Cam 15–19)* | **15p** Đọc to & rà lỗi bộ 6 câu tuần của `2.8` | **70p** |
-| **Chủ Nhật** | **25p** Tổng kết Phản xạ Nói *(Nói lại Q&A + Part 2 không nhìn giấy)* | **15p** Tổng kết *Writing Error Log* & 3 câu dài tâm đắc | **20p** Ôn Flashcard 3 Chủ đề Từ vựng + *DOL Spelling Blacklist* | **60p** |
+| Ngày         | Phiên 1 *(20p–25p)*                                                   | Phiên 2 *(30p–35p)*                                                             | Phiên 3 *(15p–20p)*                                              | Tổng/Ngày |
+| :----------- | :-------------------------------------------------------------------- | :------------------------------------------------------------------------------ | :--------------------------------------------------------------- | :-------: |
+| **Thứ 2**    | **20p** Học Từ vựng *(Chủ đề A)*                                      | **30p** Phản xạ Nói *(Q&A thường ngày + 4-3-2)*                                 | **20p** Viết Câu Ngắn $\rightarrow$ Dài *(Speaking/T2)*          |  **70p**  |
+| **Thứ 3**    | **20p** **DOL Dictation** *(+ `Connect sound` / `Same accient`)*      | **30p** Viết Câu Ngắn $\rightarrow$ Dài *(Task 1)* + Viết bài T1 + Checklist 4p | **20p** Học Từ vựng *(Chủ đề B)*                                 |  **70p**  |
+| **Thứ 4**    | **20p** Phản xạ tình huống đời sống *(`Daily_Life_Input`)*            | **30p** Speaking Part 2 *(Khung 4 bước + Ghi âm 4-3-2 sửa lỗi)*                 | **20p** **DOL Dictation** + Ngữ pháp sửa lỗi                     |  **70p**  |
+| **Thứ 5**    | **20p** Học Từ vựng *(Chủ đề C)*                                      | **35p** Viết đoạn PEEL / Bài Task 2 + Checklist 4p                              | **15p** Phản xạ nhanh *Spoken Chunks* & *Think-Aloud*            |  **70p**  |
+| **Thứ 6**    | **20p** **DOL Dictation** + Ôn bẫy dịch thô                           | **30p** Speaking Mock *(Part 1–2–3 + Cụm câu giờ)*                              | **20p** Viết lại (*Rewrite*) các câu/bài đã sửa                  |  **70p**  |
+| **Thứ 7**    | **25p** Ôn & Đặt câu với 3 Chủ đề Từ vựng tuần                        | **30p** Listening hoặc Reading chiến thuật *(Cam 15–19)*                        | **15p** Đọc to & rà lỗi bộ 6 câu tuần của `2.8`                  |  **70p**  |
+| **Chủ Nhật** | **25p** Tổng kết Phản xạ Nói *(Nói lại Q&A + Part 2 không nhìn giấy)* | **15p** Tổng kết *Writing Error Log* & 3 câu dài tâm đắc                        | **20p** Ôn Flashcard 3 Chủ đề Từ vựng + *DOL Spelling Blacklist* |  **60p**  |
 
 * **Tổng hợp 4 trụ cột đúng 480 phút/tuần:**
   * 🗣️ **Phản xạ Nói & Speaking:** 30 *(T2)* + 50 *(T4)* + 15 *(T5)* + 30 *(T6)* + 25 *(CN)* = **150 phút** *(2 giờ 30 phút)*.
