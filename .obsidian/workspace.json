@@ -4,39 +4,22 @@
     "type": "split",
     "children": [
       {
-        "id": "41cfc30ce97c70d6",
+        "id": "d049be6c563b2f20",
         "type": "tabs",
         "children": [
           {
-            "id": "9d7476da1ac3b263",
+            "id": "9096035fb49bf5c1",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "diagram-edit",
               "state": {
-                "file": "UBoot_BeagleBone/docs/01_Tong_Quan_Kien_Truc_Boot_Flow_AM335x.md",
-                "mode": "source",
-                "source": false
+                "file": "Zephyr/diagrams/02_two_phase_build_pipeline.drawio"
               },
               "icon": "lucide-file",
-              "title": "01_Tong_Quan_Kien_Truc_Boot_Flow_AM335x"
-            }
-          },
-          {
-            "id": "375e96f23f1fcd14",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:/home/thinh/speaking/notes/2026-12-03.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2026-12-03"
+              "title": "02_two_phase_build_pipeline.drawio"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -108,7 +91,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 306.71195220947266
   },
   "right": {
     "id": "f2c2d5dae0d3709f",
@@ -215,22 +198,33 @@
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
-      "command-palette:Open command palette": false
+      "command-palette:Open command palette": false,
+      "mermaid-tools:Open Mermaid Toolbar": false,
+      "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "375e96f23f1fcd14",
+  "active": "9096035fb49bf5c1",
   "lastOpenFiles": [
+    "Zephyr/diagrams/02_two_phase_build_pipeline.drawio",
+    "Zephyr/diagrams/02_sysbuild_multi_image.drawio",
+    "Zephyr/diagrams/00_zephyr_layered_architecture.drawio",
+    "Zephyr/diagrams/00_hardware_decision_tree.drawio",
+    "Zephyr/diagrams/zephyr_layered_architecture.drawio",
+    "Zephyr/diagrams/08_nrf52840_boot_flow.drawio",
+    "Zephyr/diagrams/07_xiao_uf2_ghostfat_flow.drawio",
+    "Zephyr/diagrams/06_ble_stack_layers.drawio",
+    "Zephyr/diagrams/06_power_management_flow.drawio",
+    "Zephyr/diagrams/05_zbus_pubsub_architecture.drawio",
+    "Zephyr/diagrams/05_isr_workqueue_flow.drawio",
+    "Zephyr/01_Layer0_Workspace_West_Manifest_Va_Modules.md",
+    "Zephyr/00_Zephyr_RTOS_Mastery_Index.md",
+    "Untitled 1.canvas",
+    "Untitled.canvas",
+    "Zephyr/05_Layer4_RTOS_Kernel_Services_Threads_IPC_Va_ZBus.md",
+    "Zephyr/06_Layer5_OS_Services_Logging_Shell_Storage_PM_Va_BLE.md",
+    "file:/home/thinh/speaking/notes/2026-12-03.md",
     "UBoot_BeagleBone/docs/01_Tong_Quan_Kien_Truc_Boot_Flow_AM335x.md",
-    "Vault_Overview_Diagrams.drawio",
     "Vault_Diagrams_Overview.md",
-    "Zephyr/Zephyr_Diagrams.drawio",
-    "UBoot_BeagleBone/UBoot_BeagleBone_Diagrams.drawio",
-    "Rust_Mastery_Handbook/Rust_Mastery_Handbook_Diagrams.drawio",
-    "RaspberryPi5_BSP/RaspberryPi5_BSP_Diagrams.drawio",
-    "Go_Mastery_Handbook/Go_Mastery_Handbook_Diagrams.drawio",
-    "English/English_Diagrams.drawio",
-    "ESP32/ESP32_Diagrams.drawio",
-    "C_Cpp_Mastery_Handbook/C_Cpp_Mastery_Handbook_Diagrams.drawio",
     "English/IELTS Note/Speaking/Daily_Life_Input/0_Daily_Life_Spoken_Input_Master_Hub.md",
     "English/0_Lo_Trinh_IELTS_Ca_Nhan_Chi_Tiet.md",
     "English/IELTS Note/Connect sound.md",
@@ -238,7 +232,6 @@
     "English/IELTS Note/Writing/assets/images/task1_bar_01_consumer_goods.jpg",
     "English/IELTS Note/_IELTS_Note_Master_Index.md",
     "English/IELTS Note/Reading/0_Reading_Master_Synthesis_and_Progressive_Examples.md",
-    "English/IELTS Note/Reading",
     "English/IELTS Note/Listening/0_Listening_Master_Synthesis_and_Progressive_Examples.md",
     "English/IELTS Note/Speaking/0_Speaking_Master_Synthesis_and_Progressive_Examples.md",
     "English/IELTS Note/Writing/0_Writing_Master_Synthesis_and_Progressive_Examples.md",
@@ -251,12 +244,6 @@
     "English/IELTS Note/Writing/task2/problem_solution/Sample_01_Criminal_Reoffending.md",
     "English/IELTS Note/Writing/task2/problem_solution/0_Problem_Solution_Index.md",
     "English/IELTS Note/Writing/task2/discuss_both_views/Sample_05_Corporations_vs_Individuals_Environmental_Protection.md",
-    "English/IELTS Note/Writing/task2/discuss_both_views/Sample_04_International_Tourism_Benefits_vs_Harm.md",
-    "English/IELTS Note/Writing/task2/discuss_both_views/Sample_03_Early_Technology_Exposure_Children.md",
-    "English/IELTS Note/Writing/task2/discuss_both_views/Sample_02_Free_University_Education.md",
-    "English/IELTS Note/Writing/task2/discuss_both_views/Sample_01_University_vs_Work_Experience.md",
-    "English/IELTS Note/Writing/task2/discuss_both_views/0_Discuss_Both_Views_Index.md",
-    "English/IELTS Note/Writing/task2/direct_questions/Sample_04_Art_Subjects_School_Curriculum.md",
     "English/IELTS Note/Writing/assets/images/task1_table_01_consumer_spending.jpg",
     "English/IELTS Note/Writing/assets/images/task1_process_03_brick.jpg",
     "English/IELTS Note/Writing/assets/images/task1_process_02_silkworm.jpg",
@@ -265,8 +252,6 @@
     "English/IELTS Note/Writing/assets/images/task1_mixed_01_glasgow.png",
     "English/IELTS Note/Writing/assets/images/task1_map_03_grange_park.jpg",
     "English/IELTS Note/Writing/assets/images/task1_map_02_island.png",
-    "English/IELTS Note/Writing/assets/images/task1_map_01_meadowside.jpg",
-    "Untitled.canvas",
-    "Untitled 1.canvas"
+    "English/IELTS Note/Writing/assets/images/task1_map_01_meadowside.jpg"
   ]
 }
