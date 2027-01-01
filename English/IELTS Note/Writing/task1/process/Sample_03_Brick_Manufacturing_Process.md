@@ -140,7 +140,7 @@ In the subsequent thermal phase, the dried bricks are loaded into a high-tempera
 1. **Mệnh đề quan hệ với giới từ 'after which':**
    - Ví dụ: `...deposited onto a metal grid to filter out oversized particles, after which it passes through...`
    - Tác dụng: Nối hai công đoạn tuần tự một cách mượt mà không cần tách thành 2 câu rời rạc.
-   - 🔗 *Tài liệu đối chiếu:* [[IELTS Note/Grammar & Cohesion/2. Sentence Structures & Writing/2.2. Clause Combination & Complex Sentences.md]]
+   - 🔗 *Tài liệu đối chiếu:* [[IELTS Note/Grammar & Cohesion/2. Sentence Structures & Writing/2.4. Complex Sentences & Clause Breakdown.md]]
 2. **Trạng từ không gian quy chiếu lùi 'Here':**
    - Ví dụ: `Here, they undergo a two-step firing process...`
    - Tác dụng: Tạo mối liên kết ngữ nghĩa chặt chẽ với danh từ địa điểm ở câu trước (*high-temperature kiln*).

@@ -45,6 +45,7 @@ Chào mừng bạn đến với hệ sinh thái học **IELTS Writing** được
 | 🔍 **Cause / Problem & Solution (Nguyên nhân & Giải pháp)** | `5 bài mẫu` | [[task2/problem_solution/0_Problem_Solution_Index\|Cẩm nang & Mục lục 🔗]] |
 | ⚖️ **Advantages & Disadvantages (Lợi ích & Bất lợi)** | `4 bài mẫu` | [[task2/advantages_disadvantages/0_Advantages_Disadvantages_Index\|Cẩm nang & Mục lục 🔗]] |
 | ❓ **Direct Questions (Câu hỏi trực tiếp / Hai phần)** | `4 bài mẫu` | [[task2/direct_questions/0_Direct_Questions_Index\|Cẩm nang & Mục lục 🔗]] |
+| ⚖️ **Positive or Negative Development** *(Mới)* | `3 bài mẫu` | [[task2/positive_negative/0_Positive_Negative_Development_Guide_and_Samples\|Chiến lược & 3 Bài Mẫu Band 8.5 🔗]] |
 
 ---
 
@@ -53,6 +54,7 @@ Chào mừng bạn đến với hệ sinh thái học **IELTS Writing** được
 > 
 > 0. 🛑 **Nền tảng sống còn (Chống mất điểm oan):** Nắm vững quy tắc dấu phẩy trước/sau *and*, cách dùng *However / Therefore*, diệt sạch 3 lỗi tối kỵ (*Comma Splice, Run-on, Fragment*) và 8 cạm bẫy dịch thô từ tiếng Việt:  
 >    👉 [[Common_Sentence_Errors_and_Punctuation_Guide|Đại Cẩm Nang Sửa Lỗi Viết Câu & Quy Tắc Đặt Dấu Câu Trong Tiếng Anh 🔗]]
+>    👉 [[Writing_Self_Editing_Clinic_20_Error_Drills|🩺 Phòng Khám Tự Sửa Lỗi Writing (20 Đoạn Thực Chiến T1 & T2) 🔗]]
 > 
 > 1. 🟢 **Chặng 1 (Band 5.0 ➔ 6.5):** Diệt sạch lỗi ngữ pháp cơ bản, sử dụng các **khung câu an toàn tuyệt đối**, luyện **bậc thang paraphrase từng nấc** và đọc các bài mẫu đối chiếu 3 band điểm:  
 >    👉 [[Band_Progression_Guide_5_to_7.5|Cẩm Nang Nâng Band Từng Bậc: Lộ Trình Từ Band 5.0 Lên 6.0, 6.5, 7.0 & 7.5 🔗]]

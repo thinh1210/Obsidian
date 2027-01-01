@@ -139,10 +139,10 @@ Turning to the southern section, the entrance via Eldon Street persists, but vis
 ## 4. 🛠️ Cấu Trúc Ngữ Pháp Đắt Giá (Grammar & Cohesion)
 1. **Thì Hiện tại hoàn thành bị động cho biểu đồ Hiện tại (Present Perfect Passive):**
    - Công viên so sánh từ năm 1920 đến *Today* (hôm nay), do đó các công trình đã hoàn tất phải dùng: `has been demolished`, `have been preserved`, `has been removed`.
-   - 🔗 *Tài liệu đối chiếu:* [[IELTS Note/Grammar & Cohesion/1. Tenses & Core Grammar/1.3. Present Perfect & Continuous.md]]
+   - 🔗 *Tài liệu đối chiếu:* [[IELTS Note/Grammar & Cohesion/1. Tenses & Core Grammar/1.1. Present Tenses.md]]
 2. **Mệnh đề quan hệ không giới hạn miêu tả chức năng nguyên bản:**
    - Ví dụ: `...the pond previously situated in the north-east, which was originally designated for water plants, has been...`
-   - 🔗 *Tài liệu đối chiếu:* [[IELTS Note/Grammar & Cohesion/2. Sentence Structures & Writing/2.2. Clause Combination & Complex Sentences.md]]
+   - 🔗 *Tài liệu đối chiếu:* [[IELTS Note/Grammar & Cohesion/2. Sentence Structures & Writing/2.4. Complex Sentences & Clause Breakdown.md]]
 3. **Mệnh đề phân từ hiện tại bình luận kết quả (Resultative Participle Clause):**
    - Ví dụ: `..., further cementing the park’s shift toward modern performance arts.`
    - 🔗 *Tài liệu đối chiếu:* [[IELTS Note/Grammar & Cohesion/2. Sentence Structures & Writing/2.4. Complex Sentences & Clause Breakdown.md]]

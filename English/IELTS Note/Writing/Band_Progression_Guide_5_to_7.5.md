@@ -28,10 +28,10 @@ tags:
 ## Mục Lục Điều Hướng Nhanh
 
 - [[#I. BẢN ĐỒ TIÊU CHÍ CHẤM THI: GIẢI MÃ SỰ KHÁC BIỆT GIỮA BAND 5.0, 6.5 VÀ 7.5]]
-  - [[#1. Task Achievement / Task Response (Hoàn thành yêu cầu đề bài)]]
-  - [[#2. Coherence & Cohesion (Mạch lạc & Liên kết ý)]]
-  - [[#3. Lexical Resource (Vốn từ vựng & Độ chính xác)]]
-  - [[#4. Grammatical Range & Accuracy (Đa dạng & Độ chính xác ngữ pháp)]]
+  - [[#I. BẢN ĐỒ TIÊU CHÍ CHẤM THI: GIẢI MÃ SỰ KHÁC BIỆT GIỮA BAND 5.0, 6.5 VÀ 7.5|1. Task Achievement / Task Response (Hoàn thành yêu cầu đề bài)]]
+  - [[#I. BẢN ĐỒ TIÊU CHÍ CHẤM THI: GIẢI MÃ SỰ KHÁC BIỆT GIỮA BAND 5.0, 6.5 VÀ 7.5|2. Coherence & Cohesion (Mạch lạc & Liên kết ý)]]
+  - [[#I. BẢN ĐỒ TIÊU CHÍ CHẤM THI: GIẢI MÃ SỰ KHÁC BIỆT GIỮA BAND 5.0, 6.5 VÀ 7.5|3. Lexical Resource (Vốn từ vựng & Độ chính xác)]]
+  - [[#I. BẢN ĐỒ TIÊU CHÍ CHẤM THI: GIẢI MÃ SỰ KHÁC BIỆT GIỮA BAND 5.0, 6.5 VÀ 7.5|4. Grammatical Range & Accuracy (Đa dạng & Độ chính xác ngữ pháp)]]
 - [[#II. BẬC THANG PARAPHRASE THỰC CHIẾN (PARAPHRASE LADDERS 5.0 -> 7.5)]]
   - [[#A. Bậc Thang Paraphrase Cho Task 1 (Mô Tả Số Liệu, Bản Đồ, Quy Trình)]]
   - [[#B. Bậc Thang Paraphrase Cho Task 2 (Nghị Luận Xã Hội)]]

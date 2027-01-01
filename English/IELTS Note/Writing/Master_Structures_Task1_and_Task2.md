@@ -25,7 +25,7 @@ tags:
 
 ## 📑 Mục Lục Điều Hướng Nhanh
 
-- [[#🏛️ PHẦN I ĐẠI CẨM NANG CẤU TRÚC TASK 1 (ACADEMIC REPORTS)]]
+- [[#🏛️ PHẦN I: ĐẠI CẨM NANG CẤU TRÚC TASK 1 (ACADEMIC REPORTS)]]
   - [[#1. Cấu Trúc Mở Bài Chuẩn Mực (Introduction Paraphrasing)]]
   - [[#2. Công Thức Viết Đoạn Tổng Quan Đắt Giá (Overview Mastery)]]
   - [[#3. Cấu Trúc Mô Tả Xu Hướng & Biến Động Số Liệu (Trends & Movements)]]
@@ -35,7 +35,7 @@ tags:
   - [[#7. Cấu Trúc Chuyên Biệt Cho Dạng Bản Đồ (Map & Spatial Transformations)]]
   - [[#8. Cấu Trúc Chuyên Biệt Cho Dạng Quy Trình (Process & Sequential Chains)]]
   - [[#9. Nghệ Thuật Dùng Mệnh Đề Phân Từ Trong Task 1 (Participle Clauses)]]
-- [[#🏛️ PHẦN II ĐẠI CẨM NANG CẤU TRÚC TASK 2 (ACADEMIC ESSAYS)]]
+- [[#🏛️ PHẦN II: ĐẠI CẨM NANG CẤU TRÚC TASK 2 (ACADEMIC ESSAYS)]]
   - [[#1. Công Thức Mở Bài & Nêu Lập Trường Theo Từng Dạng Bài (Thesis Statements by Question Type)]]
   - [[#2. Công Thức Viết Câu Chủ Đề (Topic Sentence Frames)]]
   - [[#3. Cấu Trúc Khai Triển Quan Hệ Nhân - Quả Đa Tầng (Deep Causal & Explanatory Linkages)]]
@@ -45,7 +45,7 @@ tags:
   - [[#7. Nghệ Thuật Dùng Đại Từ Quan Hệ Bao Trùm ('Sentential which')]]
   - [[#8. Kỹ Thuật Danh Từ Hóa Học Thuật (Academic Nominalisation)]]
   - [[#9. Công Thức Kết Bài Quyền Lực (Powerful Conclusion Frames)]]
-- [[#💎 PHẦN III MA TRẬN TỪ NỐI & COLLOCATIONS "VÀNG" (CHEAT SHEET)]]
+- [[#💎 PHẦN III: MA TRẬN TỪ NỐI & COLLOCATIONS "VÀNG" (CHEAT SHEET)]]
 
 ---
 

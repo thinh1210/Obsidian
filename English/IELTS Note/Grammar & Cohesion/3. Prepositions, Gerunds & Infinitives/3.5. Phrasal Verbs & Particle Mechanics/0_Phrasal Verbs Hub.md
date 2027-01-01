@@ -36,6 +36,11 @@
   * 🤾 **[[THROW|20. THROW]]**: *throw away (vứt bỏ), throw up (nôn mửa/bỏ việc), throw back, throw out, throw in...*
 * **Nhóm 5 (Mở Rộng Các Động Từ Thông Dụng Khác):**
   * 🌟 **[[EXTENDED_COMMON_VERBS|21. EXTENDED_COMMON_VERBS]]**: *cheer up, show up, calm down, settle down, boil down to, figure out, find out, stand out, burn out, check in, fit in, call off, show off, lay off, carry on, count on, mull over, pass away, see through, follow through, pull through...*
+* **Nhóm 6 (Chuyên Đề Mở Rộng Cho IELTS & Giao Tiếp Thực Chiến — Mới Bổ Sung):**
+  * 🔧 **[[WORK_CALL_PULL_PASS_DROP_PICK|22. WORK, CALL, PULL, PASS, DROP, PICK]]**: *Bổ sung 6 động từ gốc siêu thông dụng còn khuyết (~36 cụm kèm cơ chế Vector tiểu từ).*
+  * 🗣️ **[[IELTS_SPEAKING_DAILY_PHRASAL_VERBS|23. IELTS Speaking & Daily Life (64 Phrasal Verbs)]]**: *8 chủ đề đời sống + quy tắc tách tân ngữ (`[SEP]/[INSEP]`) + bảng nâng Band 5.0 ➔ 7.5+.*
+  * 📝 **[[IELTS_ACADEMIC_AND_WRITING_PHRASAL_VERBS|24. IELTS Academic & Writing (52 Phrasal Verbs)]]**: *Cụm dùng chuẩn trong Task 1/2/Part 3 + bảng hoán đổi khẩu ngữ ➔ từ đơn học thuật.*
+  * 🧩 **[[THREE_PART_PHRASAL_VERBS_AND_DRILLS|25. 3-Part Phrasal Verbs (35 Cụm) & 20 Bài Tập]]**: *Cụm 3 thành phần bất ly (`V + Particle + Prep`) + 20 bài tập điền từ, sửa lỗi, paraphrase kèm đáp án.*
 
 ---
 

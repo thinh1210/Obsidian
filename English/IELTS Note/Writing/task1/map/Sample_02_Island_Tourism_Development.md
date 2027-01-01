@@ -149,7 +149,7 @@ Regarding service and transport infrastructure, a reception building was constru
 3. **Mệnh đề rút gọn sau dấu hai chấm (Explanatory Ellipsis):**
    - Ví dụ: `: one cluster erected in the western zone and another situated near the center...`
    - Tác dụng: Trình bày chi tiết song hành ngắn gọn, tránh lặp lại cấu trúc `There was... and there was...`.
-   - 🔗 *Tài liệu đối chiếu:* [[IELTS Note/Grammar & Cohesion/2. Sentence Structures & Writing/2.2. Clause Combination & Complex Sentences.md]]
+   - 🔗 *Tài liệu đối chiếu:* [[IELTS Note/Grammar & Cohesion/2. Sentence Structures & Writing/2.4. Complex Sentences & Clause Breakdown.md]]
 
 ---
 

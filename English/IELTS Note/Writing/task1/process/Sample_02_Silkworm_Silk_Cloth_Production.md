@@ -140,10 +140,10 @@ In terms of silk cloth production, undamaged cocoons are initially selected and 
 2. **Kỹ thuật dùng Shell Noun đồng vị ngữ (Appositive Shell Noun):**
    - Ví dụ: `..., an undertaking that lasts between three and eight days.`
    - Tác dụng: Thay thế cho mệnh đề quan hệ rườm rà `which is an undertaking that...`, nâng tầm học thuật của câu.
-   - 🔗 *Tài liệu đối chiếu:* [[IELTS Note/Grammar & Cohesion/2. Sentence Structures & Writing/2.2. Clause Combination & Complex Sentences.md]]
+   - 🔗 *Tài liệu đối chiếu:* [[IELTS Note/Grammar & Cohesion/2. Sentence Structures & Writing/2.4. Complex Sentences & Clause Breakdown.md]]
 3. **Cấu trúc liên kết thời gian với V-ing bị động:**
    - Ví dụ: `...before being woven on a loom into fabric.`
-   - 🔗 *Tài liệu đối chiếu:* [[IELTS Note/Grammar & Cohesion/3. Prepositions, Gerunds & Infinitives/3.2. Gerunds & Infinitives (Danh động từ & Động từ nguyên mẫu).md]]
+   - 🔗 *Tài liệu đối chiếu:* [[IELTS Note/Grammar & Cohesion/3. Prepositions, Gerunds & Infinitives/3.2. Gerunds & Infinitives.md]]
 
 ---
 

@@ -2,8 +2,10 @@
 
 Chào mừng bạn đến với góc học tập **Ngữ pháp, Kỹ năng Liên kết câu & Kho Mẫu câu Luyện thi IELTS (Grammar, Cohesion & IELTS Patterns)**. Đây là nơi tổng hợp các quy tắc ngữ pháp cốt lõi, cách sử dụng giới từ, danh động từ, các phương pháp viết câu mạch lạc và hệ thống **mẫu câu chuyên sâu chia theo từng phần thi IELTS Speaking & Writing**.
 
-> [!IMPORTANT] Điểm Bắt Đầu Mới (Tổng Hợp & Ví Dụ Tăng Dần)
+> [!IMPORTANT] Điểm Bắt Đầu Mới (Tổng Hợp, Diệt Lỗi Gốc & Phrasal Verbs Mở Rộng)
 > - 📘 **[[0_Grammar_Cohesion_Master_Synthesis_and_Progressive_Examples|Tổng Hợp Kiến Thức Ngữ Pháp & Kho 128 Ví Dụ Tiến Hóa (Band 4.5 ➔ 8.5+)]]:** Bức tranh tổng hợp 3 tầng + 32 chuỗi ví dụ tăng dần độ khó theo 8 chuyên đề.
+> - 🆕 **5 Bài Diệt Lỗi Cốt Lõi (Khối 1):** [[1. Tenses & Core Grammar/1.4. Articles & Countable-Uncountable Nouns|1.4 Mạo từ & Danh từ]] • [[1. Tenses & Core Grammar/1.5. Subject-Verb Agreement & Pronouns Accuracy|1.5 S–V & Đại từ]] • [[1. Tenses & Core Grammar/1.6. Word Order, Adverbs & Modifiers|1.6 Trật tự từ]] • [[1. Tenses & Core Grammar/1.7. Comparisons, Quantifiers & Data Language|1.7 So sánh T1]] • [[1. Tenses & Core Grammar/1.8. Modals & Academic Hedging|1.8 Modals & Hedging]]
+> - 🆕 **Mở Rộng Phrasal Verbs (`3.5`):** [[3. Prepositions, Gerunds & Infinitives/3.5. Phrasal Verbs & Particle Mechanics/0_Phrasal Verbs Hub|🧭 Hub (+4 chuyên đề: 64 Speaking, 52 Academic, 6 Động từ gốc, 35 Cụm 3-Part & Drills)]]
 > - 🏛️ **[[../_IELTS_Note_Master_Index|Trung Tâm 5 Kỹ Năng IELTS Note]]** | 🗺️ **[[../../0_Lo_Trinh_IELTS_Ca_Nhan_Chi_Tiet|Lộ Trình Học 8 Giờ/Tuần]]**
 
 ---
