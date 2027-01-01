@@ -9,38 +9,9 @@
 
 Khác với một dự án C/Makefile truyền thống (chỉ biên dịch `.c` $\rightarrow$ `.o` rồi link thành `.elf`), Zephyr chạy một quy trình **Build 2 Pha** rất chặt chẽ do sự tham gia của DeviceTree, Kconfig và bảng cấu trúc Kernel tĩnh:
 
-```mermaid
-flowchart TD
-    subgraph Phase1["PHA 1: CONFIGURATION PHASE (Chạy khi cấu hình CMake)"]
-        direction TB
-        DTS_In["Board .dts + SoC .dtsi + app.overlay"] --> CPP["C Preprocessor (cpp)\nXử lý #include & macro"]
-        YAML["YAML Bindings (dts/bindings/*.yaml)"] --> EDTLIB
-        CPP --> DTC["DeviceTree Compiler (dtc) & Python edtlib"]
-        DTC --> EDTLIB["Kiểm chuẩn & Hợp nhất"]
-        EDTLIB --> DTS_Out["build/zephyr/zephyr.dts\n(Cây phần cứng hợp nhất)"]
-        EDTLIB --> DT_H["include/generated/zephyr/devicetree_generated.h\n(Hàng nghìn #define DT_*)"]
-        EDTLIB --> DTS_K["Cờ tự động bật: DT_HAS_*_ENABLED"]
+![[diagrams/02_two_phase_build_pipeline.drawio]]
 
-        KConf_In["Board _defconfig + prj.conf + Kconfig tree"] --> KConfLib["Python kconfiglib"]
-        DTS_K --> KConfLib
-        KConfLib --> DotConfig["build/zephyr/.config"]
-        KConfLib --> AutoH["include/generated/zephyr/autoconf.h\n(#define CONFIG_*)"]
-    end
-
-    subgraph Phase2["PHA 2: COMPILATION & TWO-PASS LINKING PHASE (Ninja / Make)"]
-        direction TB
-        Src["App C Code + Zephyr Kernel + Drivers + Vendor HAL"] --> CC["GCC / Clang Biên dịch -> *.obj"]
-        DT_H --> CC
-        AutoH --> CC
-        CC --> Pass1["Linker Lượt 1 -> zephyr_pre0.elf"]
-        Pass1 --> PostScripts["Python Post-Scripts:\n- gen_isr_tables.py (Bảng ngắt tĩnh)\n- gen_kobject_list.py (Bảng Kernel Objects & Syscall)\n- Sắp xếp DEVICE_DT_DEFINE theo Init Level"]
-        PostScripts --> GeneratedC["Sinh bảng dữ liệu nhị phân isr_tables.c / kobject_hash.c"]
-        GeneratedC --> Pass2["Linker Lượt 2 (Final) -> zephyr.elf"]
-        Pass2 --> Out["Post-Build: zephyr.hex / zephyr.bin / zephyr.uf2"]
-    end
-
-    Phase1 ==> Phase2
-```
+> *[Mở sơ đồ Draw.io: `02_two_phase_build_pipeline.drawio`](./diagrams/02_two_phase_build_pipeline.drawio)*
 
 ### Tại sao Zephyr phải chạy Linker 2 lượt (`zephyr_pre0.elf` $\rightarrow$ `zephyr.elf`)?
 Đây là một điểm thiết kế cực kỳ thông minh giúp Zephyr đạt hiệu năng tối đa trên vi điều khiển ít RAM:
@@ -107,15 +78,9 @@ Trên các hệ nhúng hiện đại, một sản phẩm hiếm khi chỉ có 1 
 
 Trước đây Zephyr dùng cơ chế cũ trong CMake (Child/Parent Image của Nordic, rất khó bảo trì). Hiện nay chuẩn chính thức của Zephyr v4.x là **Sysbuild (System Build)**:
 
-```mermaid
-graph LR
-    SB["Sysbuild Top-Level CMake\n(west build --sysbuild -b <board>)"]
-    SB --> Conf["sysbuild.conf\n(SB_CONFIG_BOOTLOADER_MCUBOOT=y)"]
-    SB --> Img1["build/mcuboot/\n(Tự build MCUboot image)"]
-    SB --> Img2["build/<app_name>/\n(Build app + tự ký số signed.hex)"]
-    Img1 --> Merged["build/merged.hex / merged.uf2\n(Gộp sẵn Bootloader + App để nạp 1 lần)"]
-    Img2 --> Merged
-```
+![[diagrams/02_sysbuild_multi_image.drawio]]
+
+> *[Mở sơ đồ Draw.io: `02_sysbuild_multi_image.drawio`](./diagrams/02_sysbuild_multi_image.drawio)*
 
 ### Cách dùng Sysbuild cực kỳ gọn:
 1. Tạo tệp `sysbuild.conf` ở thư mục gốc dự án của bạn:

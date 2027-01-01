@@ -1,0 +1,73 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="init-levels" name="5 Boot Init Levels">
+    <mxGraphModel adaptiveColors="none" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Chuỗi 5 Cấp Độ Khởi Tạo Hệ Thống Trước Khi Vào main()" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#0F172A;ddRole=title;" vertex="1" parent="1">
+          <mxGeometry x="20" y="12" width="1040" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="pre" value="TIỀN NHÂN&lt;br&gt;&lt;small&gt;Chưa có&lt;br&gt;Scheduler&lt;br&gt;&amp;amp;amp; Thread&lt;/small&gt;" style="swimlane;horizontal=0;startSize=135;rounded=1;arcSize=4;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=14;fontStyle=1;html=1;ddRole=container;" vertex="1" parent="1">
+          <mxGeometry x="20" y="62" width="1000" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="reset" value="Reset_Handler()&lt;br&gt;&lt;small&gt;Assembly startup&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#64748B;fontColor=#0F172A;fontSize=14;ddRole=neutral;" vertex="1" parent="pre">
+          <mxGeometry x="155" y="24" width="145" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="cstart" value="z_cstart()&lt;br&gt;&lt;small&gt;Copy .data · xóa .bss&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#64748B;fontColor=#0F172A;fontSize=14;ddRole=neutral;" vertex="1" parent="pre">
+          <mxGeometry x="328" y="24" width="145" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="l1" value="1. EARLY&lt;br&gt;&lt;small&gt;CPU &amp;amp; SoC sớm&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=14;ddRole=step;" vertex="1" parent="pre">
+          <mxGeometry x="501" y="24" width="130" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="l2" value="2. PRE_KERNEL_1&lt;br&gt;&lt;small&gt;Clock · Pinmux&lt;br&gt;UART sớm&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=14;ddRole=step;" vertex="1" parent="pre">
+          <mxGeometry x="659" y="24" width="155" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="l3" value="3. PRE_KERNEL_2&lt;br&gt;&lt;small&gt;Dịch vụ tiền nhân&lt;br&gt;khác&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=14;ddRole=step;" vertex="1" parent="pre">
+          <mxGeometry x="842" y="24" width="140" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r_c" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;strokeWidth=1.5;fontSize=12;fontColor=#334155;ddRole=neutral;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="pre" source="reset" target="cstart">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c_l1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#2563EB;strokeWidth=1.5;fontSize=12;fontColor=#1D4ED8;ddRole=step;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="pre" source="cstart" target="l1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_l1_l2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#2563EB;strokeWidth=1.5;fontSize=12;fontColor=#1D4ED8;ddRole=step;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="pre" source="l1" target="l2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_l2_l3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#2563EB;strokeWidth=1.5;fontSize=12;fontColor=#1D4ED8;ddRole=step;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="pre" source="l2" target="l3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="post" value="SAU NHÂN&lt;br&gt;&lt;small&gt;Dùng được&lt;br&gt;Mutex, IRQ&lt;br&gt;&amp;amp;amp; Scheduler&lt;/small&gt;" style="swimlane;horizontal=0;startSize=135;rounded=1;arcSize=4;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=14;fontStyle=1;html=1;ddRole=container;" vertex="1" parent="1">
+          <mxGeometry x="20" y="234" width="1000" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="main" value="int main(void)&lt;br&gt;&lt;small&gt;Chạy trong&lt;br&gt;Main Thread&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#16A34A;fontColor=#064E3B;fontSize=14;fontStyle=1;ddRole=success;" vertex="1" parent="post">
+          <mxGeometry x="155" y="24" width="175" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="l5" value="5. APPLICATION&lt;br&gt;&lt;small&gt;Dịch vụ app / Init&lt;br&gt;cuối trước main()&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#2E1065;fontSize=14;ddRole=custom;" vertex="1" parent="post">
+          <mxGeometry x="375" y="24" width="185" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="l4" value="4. POST_KERNEL&lt;br&gt;&lt;small&gt;I2C · SPI · QSPI Flash&lt;br&gt;Sensor · USB · PM&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#EA580C;fontColor=#431407;fontSize=14;fontStyle=1;ddRole=warning;" vertex="1" parent="post">
+          <mxGeometry x="605" y="24" width="200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="sched" value="Bật Scheduler&lt;br&gt;&lt;small&gt;&amp;amp; Enable Interrupts&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;fontColor=#451A03;fontSize=14;fontStyle=1;ddRole=decision;" vertex="1" parent="post">
+          <mxGeometry x="842" y="24" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="e_l3_sched" value="Chuyển sang Kernel sống" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#D97706;strokeWidth=1.5;fontSize=12;fontColor=#B45309;ddRole=decision;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="l3" target="sched">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sched_l4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#EA580C;strokeWidth=1.5;fontSize=12;fontColor=#C2410C;ddRole=warning;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="post" source="sched" target="l4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_l4_l5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7C3AED;strokeWidth=1.5;fontSize=12;fontColor=#6D28D9;ddRole=custom;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="post" source="l4" target="l5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_l5_main" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#16A34A;strokeWidth=1.5;fontSize=12;fontColor=#15803D;ddRole=success;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="post" source="l5" target="main">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="Driver lỗi ở POST_KERNEL sẽ đặt initialized=false (kiểm tra bằng device_is_ready())" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#475569;ddRole=legend;" vertex="1" parent="1">
+          <mxGeometry x="20" y="368" width="1040" height="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

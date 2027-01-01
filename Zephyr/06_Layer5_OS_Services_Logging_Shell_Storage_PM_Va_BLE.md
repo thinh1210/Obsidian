@@ -99,15 +99,9 @@ Khi kết hợp **Sysbuild (`SB_CONFIG_BOOTLOADER_MCUBOOT=y` ở Lớp 1)** và 
 
 Zephyr đạt mức tiêu thụ dòng cực thấp (vài µA ở chế độ ngủ) nhờ cơ chế tự động hoàn toàn giữa **RTOS Idle Thread** và **Driver Device Model**:
 
-```mermaid
-flowchart TD
-    Sched["Tất cả Thread đều gọi k_sleep() hoặc đợi k_sem"] --> Idle["Kernel nhảy vào Idle Thread"]
-    Idle --> Calc["Tính thời gian tới sự kiện Timer/Wakeup kế tiếp"]
-    Calc --> Policy{"So sánh với ngưỡng Residency\ncủa các PM States"}
-    Policy -- "Đủ thời gian ngủ sâu" --> PM_Dev["1. Gọi PM_DEVICE_ACTION_SUSPEND\ncho các ngoại vi + chuyển pinctrl sang 'sleep'"]
-    PM_Dev --> SoC_Sleep["2. Đưa CPU & Clock vào trạng thái\nSUSPEND_TO_IDLE / STANDBY"]
-    SoC_Sleep -- "Khi có Ngắt / RTC hết giờ" --> Wake["3. Đánh thức CPU -> Khôi phục pinctrl 'default'"]
-```
+![[diagrams/06_power_management_flow.drawio]]
+
+> *[Mở sơ đồ Draw.io: `06_power_management_flow.drawio`](./diagrams/06_power_management_flow.drawio)*
 
 ### Hai cấp độ Power Management trong Zephyr:
 1. **System Power Management (`CONFIG_PM=y`):** Toàn hệ thống tự động đi ngủ mỗi khi các Thread đều rảnh trong `k_msleep()`, không cần viết vòng lặp ngủ thủ công. Các trạng thái chuẩn gồm: `ACTIVE`, `RUNTIME_IDLE`, `SUSPEND_TO_IDLE`, `STANDBY`, `SOFT_OFF` (tắt sâu hoàn toàn, chỉ tỉnh lại qua nút nhấn GPIO hoặc Reset).
@@ -122,25 +116,9 @@ flowchart TD
 ### A. Kiến trúc Phân tầng Bluetooth Low Energy (BLE)
 Zephyr sở hữu một trong những **BLE Stack mã nguồn mở chuẩn Bluetooth SIG** hoàn chỉnh nhất hiện nay, chia thành 2 phần giao tiếp qua chuẩn **HCI (Host Controller Interface)**:
 
-```mermaid
-graph TD
-    App["Ứng dụng của bạn (GAP Advertising, GATT Services, Notifications)"]
-    subgraph Host["BLE HOST (zephyr/subsys/bluetooth/host/)"]
-        GATT["GATT / ATT (Định nghĩa Service & Characteristic tĩnh)"]
-        GAP["GAP (Quảng bá Advertising, Quét Scan, Kết nối)"]
-        SMP["SMP (Bảo mật Pairing / Bonding / Mã hóa AES)"]
-        L2CAP["L2CAP (Ghép kênh & Phân mảnh gói tin)"]
-        App --> GATT & GAP
-        GATT & GAP --> SMP --> L2CAP
-    end
-    HCI["Giao diện HCI (Nội bộ RAM hoặc qua UART/SPI nếu 2 chip rời)"]
-    subgraph Ctrl["BLE CONTROLLER (zephyr/subsys/bluetooth/controller/ hoặc SoftDevice)"]
-        LL["Link Layer (Xử lý timing khe thời gian chính xác µs)"]
-        PHY["Radio PHY (2.4 GHz RF trên nRF52 / ESP32 / STM32WB...)"]
-        LL --> PHY
-    end
-    L2CAP <--> HCI <--> LL
-```
+![[diagrams/06_ble_stack_layers.drawio]]
+
+> *[Mở sơ đồ Draw.io: `06_ble_stack_layers.drawio`](./diagrams/06_ble_stack_layers.drawio)*
 
 #### Khung Code C BLE Peripheral tối giản (Bật `CONFIG_BT=y`, `CONFIG_BT_PERIPHERAL=y`):
 ```c

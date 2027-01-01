@@ -1,0 +1,76 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="west-ws" name="West Workspace Structure">
+    <mxGraphModel adaptiveColors="none" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Cấu Trúc Vật Lý Của Một Zephyr Workspace (Multi-Repo)" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#0F172A;ddRole=title;" vertex="1" parent="1">
+          <mxGeometry x="20" y="12" width="980" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="ws" value="Workspace Root&lt;br&gt;&lt;small&gt;vd: ~/zephyrproject/&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#16A34A;fontColor=#064E3B;fontSize=14;fontStyle=1;ddRole=success;" vertex="1" parent="1">
+          <mxGeometry x="365" y="64" width="250" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="dotwest" value=".west/config&lt;br&gt;&lt;small&gt;Con trỏ trỏ tới&lt;br&gt;Manifest repo&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;fontColor=#451A03;fontSize=14;ddRole=decision;" vertex="1" parent="1">
+          <mxGeometry x="20" y="196" width="174" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ws_dotwest" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;strokeWidth=1.5;fontSize=12;fontColor=#334155;ddRole=neutral;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="ws" target="dotwest">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zephyr" value="zephyr/&lt;br&gt;&lt;small&gt;Nhân RTOS, Drivers,&lt;br&gt;DTS, Kconfig, CMake&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=14;ddRole=step;" vertex="1" parent="1">
+          <mxGeometry x="214" y="196" width="174" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ws_zephyr" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;strokeWidth=1.5;fontSize=12;fontColor=#334155;ddRole=neutral;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="ws" target="zephyr">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="modules" value="modules/&lt;br&gt;&lt;small&gt;Các kho mã nguồn&lt;br&gt;bên ngoài (Modules)&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#2E1065;fontSize=14;ddRole=custom;" vertex="1" parent="1">
+          <mxGeometry x="408" y="196" width="174" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ws_modules" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;strokeWidth=1.5;fontSize=12;fontColor=#334155;ddRole=neutral;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="ws" target="modules">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="boot" value="bootloader/&lt;br&gt;&lt;small&gt;mcuboot/&lt;br&gt;(OTA / DFU an toàn)&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#EA580C;fontColor=#431407;fontSize=14;ddRole=warning;" vertex="1" parent="1">
+          <mxGeometry x="602" y="196" width="174" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ws_boot" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;strokeWidth=1.5;fontSize=12;fontColor=#334155;ddRole=neutral;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="ws" target="boot">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="app" value="my-app/ &amp;amp; tools/&lt;br&gt;&lt;small&gt;Repo ứng dụng riêng&lt;br&gt;(Workspace App) &amp;amp; bsim&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#64748B;fontColor=#0F172A;fontSize=14;ddRole=neutral;" vertex="1" parent="1">
+          <mxGeometry x="796" y="196" width="174" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ws_app" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;strokeWidth=1.5;fontSize=12;fontColor=#334155;ddRole=neutral;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="ws" target="app">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mod_grp" value="modules/&lt;br&gt;&lt;small&gt;Tự nhận diện&lt;br&gt;qua tệp&lt;br&gt;zephyr/&lt;br&gt;module.yml&lt;/small&gt;" style="swimlane;horizontal=0;startSize=135;rounded=1;arcSize=4;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=14;fontStyle=1;html=1;ddRole=container;" vertex="1" parent="1">
+          <mxGeometry x="20" y="340" width="950" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="hal" value="hal/&lt;br&gt;&lt;small&gt;nordic · stm32 · espressif&lt;br&gt;rpi_pico · cmsis_6&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#EA580C;fontColor=#431407;fontSize=14;ddRole=warning;" vertex="1" parent="mod_grp">
+          <mxGeometry x="155" y="24" width="178" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="e_mod_hal" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;strokeColor=#7C3AED;strokeWidth=1.5;fontSize=12;fontColor=#6D28D9;ddRole=custom;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="modules" target="hal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lib" value="lib/&lt;br&gt;&lt;small&gt;littlefs · lvgl · nanopb&lt;br&gt;zcbor · open-amp&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=14;ddRole=step;" vertex="1" parent="mod_grp">
+          <mxGeometry x="357" y="24" width="178" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="e_mod_lib" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;strokeColor=#7C3AED;strokeWidth=1.5;fontSize=12;fontColor=#6D28D9;ddRole=custom;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="modules" target="lib">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="crypto" value="crypto/&lt;br&gt;&lt;small&gt;mbedtls · tf-psa-crypto&lt;br&gt;trusted-firmware-m&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#DC2626;fontColor=#7F1D1D;fontSize=14;ddRole=error;" vertex="1" parent="mod_grp">
+          <mxGeometry x="559" y="24" width="178" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="e_mod_crypto" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;strokeColor=#7C3AED;strokeWidth=1.5;fontSize=12;fontColor=#6D28D9;ddRole=custom;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="modules" target="crypto">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fs" value="fs/&lt;br&gt;&lt;small&gt;fatfs · littlefs&lt;br&gt;dhara (NAND FTL)&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#16A34A;fontColor=#064E3B;fontSize=14;ddRole=success;" vertex="1" parent="mod_grp">
+          <mxGeometry x="761" y="24" width="178" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="e_mod_fs" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;strokeColor=#7C3AED;strokeWidth=1.5;fontSize=12;fontColor=#6D28D9;ddRole=custom;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="modules" target="fs">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="Mọi lệnh west đều tìm ngược lên .west/config để xác định manifest repo và project-filter" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#475569;ddRole=legend;" vertex="1" parent="1">
+          <mxGeometry x="20" y="480" width="980" height="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

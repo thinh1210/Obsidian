@@ -9,16 +9,9 @@
 
 Từ Zephyr v3.6 trở đi (bao gồm toàn bộ nhánh v4.x), Zephyr chuyển sang mô hình phần cứng **Hardware Model v2 (HWMv2)** nhằm chuẩn hóa cách đặt tên và phân tách kiến trúc CPU, SoC và Board:
 
-```mermaid
-graph LR
-    Arch["1. Architecture (zephyr/arch/)\narm, arm64, riscv, xtensa, x86, posix"]
-    SoC["2. SoC & Series (zephyr/soc/<vendor>/)\nnordic/nrf52/nrf52840\nst/stm32/stm32f4\nespressif/esp32s3"]
-    Board["3. Board (zephyr/boards/<vendor>/<board>/)\nseeed/xiao_ble\nnordic/nrf52840dk\nst/nucleo_f411re"]
-    Shield["4. Shield (zephyr/boards/shields/)\nBo mở rộng cắm ngoài (màn hình, LoRa, sensor)"]
+![[diagrams/03_hwmv2_hierarchy.drawio]]
 
-    Arch --> SoC --> Board
-    Shield -. "Cộng thêm overlay lúc build\n(--shield ...)" .-> Board
-```
+> *[Mở sơ đồ Draw.io: `03_hwmv2_hierarchy.drawio`](./diagrams/03_hwmv2_hierarchy.drawio)*
 
 ### Giải mã cú pháp Target Board mới: `<board>/<soc>/<variant>`
 Khi build trên Zephyr v4.x, tên board có dạng phân cấp bằng dấu `/` (gọi là **Board Qualifiers**):

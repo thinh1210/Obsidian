@@ -11,25 +11,9 @@
 
 Để vừa đạt tính đa hình (Polymorphism — dùng chung 1 API như `i2c_transfer()` cho mọi chip) vừa tiết kiệm từng byte SRAM trên vi điều khiển, Zephyr thiết kế mọi driver xoay quanh một cấu trúc tĩnh đặt tên là **`const struct device`** (định nghĩa trong `<zephyr/device.h>`):
 
-```mermaid
-graph LR
-    subgraph ROM["BỘ NHỚ FLASH / ROM (Chỉ đọc - const)"]
-        Dev["const struct device\n(Sinh ra bởi DEVICE_DT_DEFINE)"]
-        Cfg["const struct my_config\n(Địa chỉ reg, chân GPIO, baudrate từ DTS)"]
-        API["const struct my_driver_api\n(Bảng hàm ảo vtable: .read, .write...)"]
-        Ops["struct device_ops\n(.init -> hàm khởi tạo lúc boot)"]
-        Dev -->|".config"| Cfg
-        Dev -->|".api"| API
-        Dev -->|".ops"| Ops
-    end
+![[diagrams/04_struct_device_rom_ram.drawio]]
 
-    subgraph RAM["BỘ NHỚ SRAM (Có thể ghi - mutable)"]
-        State["struct device_state\n(.initialized = true/false, .init_res = errno)"]
-        Data["struct my_data\n(Biến runtime, k_mutex, buffer tạm...)"]
-        Dev -->|".state"| State
-        Dev -->|".data"| Data
-    end
-```
+> *[Mở sơ đồ Draw.io: `04_struct_device_rom_ram.drawio`](./diagrams/04_struct_device_rom_ram.drawio)*
 
 ### Tại sao tách `config` (ROM) và `data` (RAM) lại thiên tài?
 * Mọi thông số cố định lấy từ DeviceTree (như địa chỉ thanh ghi `0x40003000`, chân CS, địa chỉ I2C `0x76`) đều nằm ở `const struct *_config` trên **Flash (ROM)**, **không tốn một byte RAM nào**.
@@ -42,17 +26,9 @@ graph LR
 
 Trong lập trình Bare-metal hay STM32Cube, bạn phải tự gọi `MX_GPIO_Init()`, `MX_I2C1_Init()` ở đầu `main()`. Trong Zephyr, **Kernel tự động khởi tạo toàn bộ driver và dịch vụ trước khi hàm `main()` của bạn được gọi**, theo một lịch trình **5 Cấp độ Khởi tạo (Init Levels)** quy định trong `<zephyr/init.h>`:
 
-```mermaid
-flowchart LR
-    Reset["Reset_Handler()\n(Assembly startup)"] --> CStart["z_cstart()\n(Copy .data, xóa .bss)"]
-    CStart --> L1["1. EARLY\n(Kiến trúc CPU, SoC sớm)"]
-    L1 --> L2["2. PRE_KERNEL_1\n(Clock, Pinmux, UART Console sớm)\nChưa có Scheduler/Thread"]
-    L2 --> L3["3. PRE_KERNEL_2\n(Dịch vụ tiền nhân khác)\nChưa có Scheduler/Thread"]
-    L3 --> Sched["Khởi động RTOS Scheduler\n& Enable Interrupts"]
-    Sched --> L4["4. POST_KERNEL\n(I2C, SPI, QSPI Flash, Sensor,\nUSB, PM — Dùng được Mutex/IRQ!)"]
-    L4 --> L5["5. APPLICATION\n(Dịch vụ app / Init cuối trước main)"]
-    L5 --> Main["Tạo Main Thread -> int main(void)"]
-```
+![[diagrams/04_boot_init_levels.drawio]]
+
+> *[Mở sơ đồ Draw.io: `04_boot_init_levels.drawio`](./diagrams/04_boot_init_levels.drawio)*
 
 ### Quy tắc sắp xếp thứ tự khởi tạo & ý nghĩa của `device_is_ready()`
 1. Trong cùng một Level (ví dụ `POST_KERNEL`), các driver được sắp xếp tăng dần theo **Priority (từ `0` đến `999`)**:
@@ -212,13 +188,9 @@ Mặc dù Zephyr có hàng trăm driver thiết bị ngoại vi (cảm biến, m
 
 Khi gặp một linh kiện/thiết bị ngoài chưa được hỗ trợ, đừng hoảng loạn — bạn có **3 Cấp độ giải quyết** tùy theo quy mô dự án:
 
-```mermaid
-flowchart TD
-    Dev["Gặp IC / Thiết bị ngoài chưa có trong Zephyr"] --> Choice{"Chọn cấp độ tích hợp"}
-    Choice -- "Nhanh nhất / Prototype" --> L1["Cấp độ 1: Application-Level Bus Access\n(Lấy node Bus i2c0/spi1 bằng DEVICE_DT_GET\nGọi thẳng i2c_write_read / spi_transceive)"]
-    Choice -- "Gọn gàng / Quản lý chân bằng DTS" --> L2["Cấp độ 2: Khai báo Node con trong app.overlay\n(Dùng i2c_dt_spec / spi_dt_spec + gpio_dt_spec)"]
-    Choice -- "Chuẩn công nghiệp / Tái sử dụng nhiều dự án" --> L3["Cấp độ 3: Viết Full Out-of-Tree Custom Driver\n+ Custom YAML Binding + DEVICE_DT_INST_DEFINE()"]
-```
+![[diagrams/04_unsupported_device_levels.drawio]]
+
+> *[Mở sơ đồ Draw.io: `04_unsupported_device_levels.drawio`](./diagrams/04_unsupported_device_levels.drawio)*
 
 ### Cấp độ 1: Giao tiếp trực tiếp qua Bus chuẩn ở tầng Ứng dụng (Nhanh nhất)
 **Nguyên lý cốt lõi:** Con chip cảm biến X chưa được Zephyr hỗ trợ, nhưng **cái Bus I2C/SPI/UART nối vào con chip đó thì đã được Zephyr hỗ trợ hoàn chỉnh!**

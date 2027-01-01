@@ -1,0 +1,76 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="ble-stack" name="Zephyr BLE Stack">
+    <mxGraphModel adaptiveColors="none" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Kiến Trúc Phân Tầng Zephyr Bluetooth Low Energy (BLE Stack)" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#0F172A;ddRole=title;" vertex="1" parent="1">
+          <mxGeometry x="20" y="12" width="980" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="b_app" value="ỨNG DỤNG&lt;br&gt;&lt;small&gt;App Code&lt;/small&gt;" style="swimlane;horizontal=0;startSize=140;rounded=1;arcSize=4;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=14;fontStyle=1;html=1;ddRole=container;" vertex="1" parent="1">
+          <mxGeometry x="20" y="60" width="940" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="ble_app" value="Ứng dụng BLE của bạn&lt;br&gt;&lt;small&gt;GAP Advertising · GATT Services · Notifications&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=14;fontStyle=1;ddRole=step;" vertex="1" parent="b_app">
+          <mxGeometry x="162" y="16" width="770" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="b_host" value="BLE HOST&lt;br&gt;&lt;small&gt;subsys/&lt;br&gt;bluetooth/&lt;br&gt;host/&lt;/small&gt;" style="swimlane;horizontal=0;startSize=140;rounded=1;arcSize=4;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=14;fontStyle=1;html=1;ddRole=container;" vertex="1" parent="1">
+          <mxGeometry x="20" y="198" width="940" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="gatt" value="GATT / ATT&lt;br&gt;&lt;small&gt;Service &amp;amp; Characteristic tĩnh&lt;br&gt;(BT_GATT_SERVICE_DEFINE)&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#2E1065;fontSize=14;ddRole=custom;" vertex="1" parent="b_host">
+          <mxGeometry x="162" y="18" width="360" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="gap" value="GAP&lt;br&gt;&lt;small&gt;Quảng bá Advertising&lt;br&gt;Quét Scan · Kết nối&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#2E1065;fontSize=14;ddRole=custom;" vertex="1" parent="b_host">
+          <mxGeometry x="572" y="18" width="360" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="smp" value="SMP (Security Manager)&lt;br&gt;&lt;small&gt;Pairing · Bonding · Mã hóa AES&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#DC2626;fontColor=#7F1D1D;fontSize=14;ddRole=error;" vertex="1" parent="b_host">
+          <mxGeometry x="162" y="114" width="360" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="l2cap" value="L2CAP&lt;br&gt;&lt;small&gt;Ghép kênh &amp;amp; Phân mảnh gói tin&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=14;ddRole=step;" vertex="1" parent="b_host">
+          <mxGeometry x="572" y="114" width="360" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="e_gatt_smp" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;strokeWidth=1.5;fontSize=12;fontColor=#334155;ddRole=neutral;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="b_host" source="gatt" target="smp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_gap_l2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;strokeWidth=1.5;fontSize=12;fontColor=#334155;ddRole=neutral;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="b_host" source="gap" target="l2cap">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_smp_l2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;strokeWidth=1.5;fontSize=12;fontColor=#334155;ddRole=neutral;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="b_host" source="smp" target="l2cap">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="b_hci" value="GIAO DIỆN&lt;br&gt;&lt;small&gt;HCI Bridge&lt;/small&gt;" style="swimlane;horizontal=0;startSize=140;rounded=1;arcSize=4;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=14;fontStyle=1;html=1;ddRole=container;" vertex="1" parent="1">
+          <mxGeometry x="20" y="444" width="940" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="hci" value="HCI (Host Controller Interface)&lt;br&gt;&lt;small&gt;Nội bộ RAM (single-chip) hoặc UART / SPI (dual-chip)&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;fontColor=#451A03;fontSize=14;fontStyle=1;ddRole=decision;" vertex="1" parent="b_hci">
+          <mxGeometry x="162" y="14" width="770" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="b_ctrl" value="CONTROLLER&lt;br&gt;&lt;small&gt;Link Layer&lt;br&gt;&amp;amp;amp; Radio PHY&lt;/small&gt;" style="swimlane;horizontal=0;startSize=140;rounded=1;arcSize=4;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=14;fontStyle=1;html=1;ddRole=container;" vertex="1" parent="1">
+          <mxGeometry x="20" y="574" width="940" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="ll" value="Link Layer (LL)&lt;br&gt;&lt;small&gt;Zephyr open-source LL / SoftDevice&lt;br&gt;Timing khe thời gian µs&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#16A34A;fontColor=#064E3B;fontSize=14;ddRole=success;" vertex="1" parent="b_ctrl">
+          <mxGeometry x="162" y="18" width="360" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="phy" value="Radio PHY (2.4 GHz RF)&lt;br&gt;&lt;small&gt;nRF52840 · ESP32 · STM32WB...&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#EA580C;fontColor=#431407;fontSize=14;ddRole=warning;" vertex="1" parent="b_ctrl">
+          <mxGeometry x="572" y="18" width="360" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ll_phy" value="RF" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#EA580C;strokeWidth=1.5;fontSize=12;fontColor=#C2410C;ddRole=warning;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="b_ctrl" source="ll" target="phy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_app_gatt" value="GATT API" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7C3AED;strokeWidth=1.5;fontSize=12;fontColor=#6D28D9;ddRole=custom;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="ble_app" target="gatt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_app_gap" value="GAP API" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7C3AED;strokeWidth=1.5;fontSize=12;fontColor=#6D28D9;ddRole=custom;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="ble_app" target="gap">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_l2_hci" value="HCI cmd/evt" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#D97706;strokeWidth=1.5;fontSize=12;fontColor=#B45309;ddRole=decision;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="l2cap" target="hci">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_hci_ll" value="HCI pkt" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#D97706;strokeWidth=1.5;fontSize=12;fontColor=#B45309;ddRole=decision;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="hci" target="ll">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="HCI tách rời Host và Controller: có thể chạy chung 1 chip (nRF52840) hoặc 2 chip rời (UART/SPI)" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#475569;ddRole=legend;" vertex="1" parent="1">
+          <mxGeometry x="20" y="686" width="980" height="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

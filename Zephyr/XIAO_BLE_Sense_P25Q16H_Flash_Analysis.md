@@ -14,13 +14,9 @@ Trên mạch **Seeed Studio XIAO nRF52840 Sense** có 2 vùng Flash hoàn toàn 
 ### Cơ chế hoạt động thực sự của UF2 Bootloader (GhostFAT trên RAM):
 Bootloader mặc định của XIAO BLE (dựa trên `Adafruit_nRF52_Bootloader`) **KHÔNG sử dụng chip `P25Q16H` làm ổ đĩa lưu file `.uf2` trung gian**. Thay vào đó, nó hoạt động theo cơ chế **GhostFAT**:
 
-```mermaid
-flowchart LR
-    PC["Máy tính (Copy file .uf2 vào ổ XIAO-SENSE)"] -- "USB MSC (Từng block 512 byte)" --> GhostFAT["Bootloader GhostFAT\n(Giả lập hệ thống tệp FAT16 trên RAM)"]
-    GhostFAT --> Check{"Kiểm tra Magic Number\n& UF2 Family ID"}
-    Check -- "Khớp Family ID" --> IntFlash["Ghi thẳng 256-byte payload\nvào Internal Flash (0x27000)\n-> Tự động Reset chạy App!"]
-    Check -- "Sai Family ID" --> Ignore["Bỏ qua block\n(Không ghi gì vào Flash!)\nHĐH PC vẫn báo copy xong do RAM Cache"]
-```
+![[diagrams/07_xiao_uf2_ghostfat_flow.drawio]]
+
+> *[Mở sơ đồ Draw.io: `07_xiao_uf2_ghostfat_flow.drawio`](./diagrams/07_xiao_uf2_ghostfat_flow.drawio)*
 
 1. Khi bạn double-tap nút Reset, Bootloader giả lập một ổ đĩa FAT16 ảo (`XIAO-SENSE` chứa `INFO_UF2.TXT`, `CURRENT.UF2`, `INDEX.HTM`) hoàn toàn từ cấu trúc tính toán động trên **RAM** (`ghostfat.c`).
 2. Khi bạn copy file `.uf2`, Bootloader nhận từng gói 512-byte qua USB, đối chiếu **UF2 Family ID** và địa chỉ đích.

@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="unsupported-dev" name="3 Levels for Unsupported Devices">
+    <mxGraphModel adaptiveColors="none" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="3 Cấp Độ Tích Hợp IC / Thiết Bị Ngoài Chưa Có Driver Trong Zephyr" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#0F172A;ddRole=title;" vertex="1" parent="1">
+          <mxGeometry x="20" y="12" width="960" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dev" value="Gặp IC / Thiết bị ngoài chưa có driver trong Zephyr&lt;br&gt;&lt;small&gt;Cảm biến mới · PMIC · ADC/DAC · FPGA nội bộ&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#EA580C;fontColor=#431407;fontSize=14;fontStyle=1;ddRole=warning;" vertex="1" parent="1">
+          <mxGeometry x="270" y="62" width="420" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="ch" value="Chọn cấp độ&lt;br&gt;&lt;small&gt;tích hợp&lt;/small&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;fontColor=#451A03;fontSize=13;ddRole=decision;" vertex="1" parent="1">
+          <mxGeometry x="385" y="158" width="190" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="e_dev_ch" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;strokeWidth=1.5;fontSize=12;fontColor=#334155;ddRole=neutral;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="dev" target="ch">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lv1" value="Cấp độ 1 · App Bus API&lt;br&gt;&lt;small&gt;Lấy Bus (i2c0/spi1) qua&lt;br&gt;DEVICE_DT_GET rồi gọi&lt;br&gt;i2c_write_read / spi_transceive&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=14;ddRole=step;" vertex="1" parent="1">
+          <mxGeometry x="20" y="316" width="280" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="lv2" value="Cấp độ 2 · Generic Overlay&lt;br&gt;&lt;small&gt;Khai báo node con trong&lt;br&gt;app.overlay (vnd,i2c-device)&lt;br&gt;Dùng i2c_dt_spec / spi_dt_spec&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#2E1065;fontSize=14;ddRole=custom;" vertex="1" parent="1">
+          <mxGeometry x="340" y="316" width="280" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="lv3" value="Cấp độ 3 · Full Custom Driver&lt;br&gt;&lt;small&gt;Out-of-Tree YAML Binding +&lt;br&gt;struct config(ROM) / data(RAM)&lt;br&gt;DEVICE_DT_INST_DEFINE()&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#16A34A;fontColor=#064E3B;fontSize=14;ddRole=success;" vertex="1" parent="1">
+          <mxGeometry x="660" y="316" width="280" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ch_1" value="Nhanh nhất / Prototype" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#2563EB;strokeWidth=1.5;fontSize=12;fontColor=#1D4ED8;ddRole=step;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="ch" target="lv1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ch_2" value="Gọn / Quản lý chân DTS" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7C3AED;strokeWidth=1.5;fontSize=12;fontColor=#6D28D9;ddRole=custom;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="ch" target="lv2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ch_3" value="Chuẩn công nghiệp" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#16A34A;strokeWidth=1.5;fontSize=12;fontColor=#15803D;ddRole=success;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="ch" target="lv3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="Từ trái sang phải: Tốc độ prototype tăng -&gt; Mức độ tái sử dụng &amp;amp; chuẩn công nghiệp tăng" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#475569;ddRole=legend;" vertex="1" parent="1">
+          <mxGeometry x="20" y="424" width="960" height="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

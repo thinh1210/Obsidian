@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="isr-workqueue" name="ISR &amp; Workqueue Flow">
+    <mxGraphModel adaptiveColors="none" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Kiến Trúc Xử Lý Ngắt: Top-Half (ISR) &amp;amp; Bottom-Half (Workqueue)" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#0F172A;ddRole=title;" vertex="1" parent="1">
+          <mxGeometry x="20" y="12" width="980" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="hw" value="Ngắt Phần Cứng&lt;br&gt;&lt;small&gt;GPIO Button / DMA Done&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#EA580C;fontColor=#431407;fontSize=14;fontStyle=1;ddRole=warning;" vertex="1" parent="1">
+          <mxGeometry x="20" y="128" width="185" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="isr" value="Top-Half: Hàm ISR&lt;br&gt;&lt;small&gt;Chạy siêu nhanh · KHÔNG block&lt;br&gt;KHÔNG dùng I2C/SPI/Mutex&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#DC2626;fontColor=#7F1D1D;fontSize=14;fontStyle=1;ddRole=error;" vertex="1" parent="1">
+          <mxGeometry x="270" y="122" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="wq" value="Bottom-Half: Workqueue&lt;br&gt;&lt;small&gt;Ngữ cảnh Thread thực thụ&lt;br&gt;Được phép gọi I2C/SPI, Mutex, sleep&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#16A34A;fontColor=#064E3B;fontSize=14;ddRole=success;" vertex="1" parent="1">
+          <mxGeometry x="660" y="62" width="290" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="app" value="Application Thread&lt;br&gt;&lt;small&gt;Đang ngủ đợi sự kiện&lt;br&gt;từ k_sem_take / k_msgq_get&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=14;ddRole=step;" vertex="1" parent="1">
+          <mxGeometry x="660" y="192" width="290" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="e_hw_isr" value="IRQ" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#EA580C;strokeWidth=1.5;fontSize=12;fontColor=#C2410C;ddRole=warning;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="hw" target="isr">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_isr_wq" value="k_work_submit()" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#16A34A;strokeWidth=1.5;fontSize=12;fontColor=#15803D;ddRole=success;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="isr" target="wq">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_isr_app" value="k_sem_give / K_NO_WAIT" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;strokeColor=#2563EB;strokeWidth=1.5;fontSize=12;fontColor=#1D4ED8;ddRole=step;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="isr" target="app">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="Cấm gọi I2C, SPI, k_mutex_lock hoặc k_msleep trực tiếp bên trong hàm ISR!" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#475569;ddRole=legend;" vertex="1" parent="1">
+          <mxGeometry x="20" y="288" width="980" height="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

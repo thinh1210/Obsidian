@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="struct-device" name="struct device ROM vs RAM">
+    <mxGraphModel adaptiveColors="none" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Giải Phẫu Mô Hình Thiết Bị (struct device) — Tách Biệt ROM &amp;amp; RAM" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#0F172A;ddRole=title;" vertex="1" parent="1">
+          <mxGeometry x="20" y="12" width="960" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="rom" value="FLASH / ROM&lt;br&gt;&lt;small&gt;Chỉ đọc&lt;br&gt;(const)&lt;/small&gt;" style="swimlane;horizontal=0;startSize=140;rounded=1;arcSize=4;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=14;fontStyle=1;html=1;ddRole=container;" vertex="1" parent="1">
+          <mxGeometry x="20" y="62" width="920" height="184" as="geometry" />
+        </mxCell>
+        <mxCell id="dev" value="const struct device&lt;br&gt;&lt;small&gt;Đăng ký tĩnh qua DEVICE_DT_DEFINE()&lt;br&gt;(Liên kết 3 con trỏ ROM &amp;amp;amp; 2 con trỏ RAM)&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=14;fontStyle=1;ddRole=step;" vertex="1" parent="rom">
+          <mxGeometry x="162" y="54" width="340" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="cfg" value="const struct my_config&lt;br&gt;&lt;small&gt;reg · chân GPIO · baudrate (từ DT_*)&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;fontColor=#451A03;fontSize=14;ddRole=decision;" vertex="1" parent="rom">
+          <mxGeometry x="590" y="16" width="305" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="api" value="const struct my_driver_api&lt;br&gt;&lt;small&gt;vtable: .read, .write...&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#2E1065;fontSize=14;ddRole=custom;" vertex="1" parent="rom">
+          <mxGeometry x="590" y="70" width="305" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="ops" value="struct device_ops&lt;br&gt;&lt;small&gt;.init() -&amp;gt; hàm khởi tạo&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#64748B;fontColor=#0F172A;fontSize=14;ddRole=neutral;" vertex="1" parent="rom">
+          <mxGeometry x="590" y="124" width="305" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="e_d_cfg" value=".config" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#D97706;strokeWidth=1.5;fontSize=12;fontColor=#B45309;ddRole=decision;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="rom" source="dev" target="cfg">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_d_api" value=".api" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7C3AED;strokeWidth=1.5;fontSize=12;fontColor=#6D28D9;ddRole=custom;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="rom" source="dev" target="api">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_d_ops" value=".ops" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;strokeWidth=1.5;fontSize=12;fontColor=#334155;ddRole=neutral;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="rom" source="dev" target="ops">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ram" value="SRAM / RAM&lt;br&gt;&lt;small&gt;Có thể ghi&lt;br&gt;(mutable)&lt;/small&gt;" style="swimlane;horizontal=0;startSize=140;rounded=1;arcSize=4;fillColor=#F8FAFC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=14;fontStyle=1;html=1;ddRole=container;" vertex="1" parent="1">
+          <mxGeometry x="20" y="306" width="920" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="state" value="struct device_state&lt;br&gt;&lt;small&gt;.initialized (bool) · .init_res (errno)&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#EA580C;fontColor=#431407;fontSize=14;ddRole=warning;" vertex="1" parent="ram">
+          <mxGeometry x="162" y="22" width="250" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="data" value="struct my_data&lt;br&gt;&lt;small&gt;Biến runtime · k_mutex · buffer tạm&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#16A34A;fontColor=#064E3B;fontSize=14;ddRole=success;" vertex="1" parent="ram">
+          <mxGeometry x="435" y="22" width="260" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="e_d_state" value=".state" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#EA580C;strokeWidth=1.5;fontSize=12;fontColor=#C2410C;ddRole=warning;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="dev" target="state">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_d_data" value=".data" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#16A34A;strokeWidth=1.5;fontSize=12;fontColor=#15803D;ddRole=success;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="dev" target="data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="Sinh tĩnh bằng DEVICE_DT_DEFINE() trong Linker Section — tốn 0 byte malloc() lúc boot" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#475569;ddRole=legend;" vertex="1" parent="1">
+          <mxGeometry x="20" y="430" width="960" height="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

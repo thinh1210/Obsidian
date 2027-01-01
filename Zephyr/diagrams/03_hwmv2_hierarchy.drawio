@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="hwmv2" name="HWMv2 Hierarchy">
+    <mxGraphModel adaptiveColors="none" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Phân Cấp Hardware Model v2 (HWMv2 — Zephyr v3.6+ / v4.x)" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#0F172A;ddRole=title;" vertex="1" parent="1">
+          <mxGeometry x="20" y="12" width="960" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="arch" value="1. Architecture&lt;br&gt;&lt;small&gt;zephyr/arch/&lt;br&gt;arm · arm64 · riscv · xtensa&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#64748B;fontColor=#0F172A;fontSize=14;fontStyle=1;ddRole=neutral;" vertex="1" parent="1">
+          <mxGeometry x="20" y="76" width="215" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="soc" value="2. SoC &amp;amp; Series&lt;br&gt;&lt;small&gt;zephyr/soc/&amp;lt;vendor&amp;gt;/&lt;br&gt;nordic/nrf52/nrf52840&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=14;fontStyle=1;ddRole=step;" vertex="1" parent="1">
+          <mxGeometry x="300" y="76" width="225" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="board" value="3. Board&lt;br&gt;&lt;small&gt;zephyr/boards/&amp;lt;vendor&amp;gt;/&lt;br&gt;seeed/xiao_ble · nrf52840dk&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#16A34A;fontColor=#064E3B;fontSize=14;fontStyle=1;ddRole=success;" vertex="1" parent="1">
+          <mxGeometry x="590" y="76" width="235" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="shield" value="4. Shield (Tùy chọn)&lt;br&gt;&lt;small&gt;zephyr/boards/shields/&lt;br&gt;Bo mở rộng (màn hình, LoRa)&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#2E1065;fontSize=14;ddRole=custom;" vertex="1" parent="1">
+          <mxGeometry x="590" y="226" width="235" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="e_a_s" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;strokeWidth=1.5;fontSize=12;fontColor=#334155;ddRole=neutral;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="arch" target="soc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s_b" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#2563EB;strokeWidth=1.5;fontSize=12;fontColor=#1D4ED8;ddRole=step;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="soc" target="board">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sh_b" value="--shield overlay" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;strokeColor=#7C3AED;strokeWidth=1.5;fontSize=12;fontColor=#6D28D9;ddRole=custom;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="shield" target="board">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="Cú pháp target mới: -b &lt;board&gt;/&lt;soc&gt;/&lt;variant&gt;  (ví dụ: xiao_ble/nrf52840/sense)" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#475569;ddRole=legend;" vertex="1" parent="1">
+          <mxGeometry x="20" y="320" width="960" height="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

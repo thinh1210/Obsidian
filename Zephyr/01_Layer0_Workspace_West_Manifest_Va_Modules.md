@@ -20,21 +20,9 @@ Giải pháp của Zephyr là xây dựng **`west`** — một công cụ dòng 
 
 Khi bạn chạy lệnh `west init` và `west update`, toàn bộ hệ thống sẽ tạo ra một thư mục gốc (gọi là **Workspace**, thường là `~/zephyrproject/`) có cấu trúc như sau:
 
-```mermaid
-graph TD
-    WS["Workspace Root (vd: ~/zephyrproject/)"]
-    WS --> DotWest[".west/config\n(Con trỏ trỏ tới vị trí Manifest repo)"]
-    WS --> Zephyr["zephyr/\n(Nhân RTOS, Drivers, DTS, Kconfig, CMake, Samples)"]
-    WS --> Modules["modules/ (Chứa các kho mã nguồn ngoài)"]
-    WS --> Boot["bootloader/\n(mcuboot/)"]
-    WS --> Tools["tools/\n(bsim, net-tools...)"]
-    WS --> App["my-app/ (Ứng dụng của bạn nếu dùng Workspace App)"]
+![[diagrams/01_west_workspace_structure.drawio]]
 
-    Modules --> HAL["hal/\n(nordic, stm32, espressif, rpi_pico, cmsis_6...)"]
-    Modules --> Lib["lib/\n(littlefs, lvgl, nanopb, zcbor, open-amp...)"]
-    Modules --> Crypto["crypto/\n(mbedtls, trusted-firmware-m...)"]
-    Modules --> FS["fs/\n(fatfs, littlefs...)"]
-```
+> *[Mở sơ đồ Draw.io: `01_west_workspace_structure.drawio`](./diagrams/01_west_workspace_structure.drawio)*
 
 > [!IMPORTANT] Vai trò sống còn của thư mục `.west/`
 > Thư mục `.west/config` chỉ là một file INI vài dòng cho `west` biết:

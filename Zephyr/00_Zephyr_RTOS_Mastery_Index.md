@@ -30,59 +30,9 @@ Nếu bạn từng làm quen với **Arduino**, **STM32Cube HAL**, **FreeRTOS (E
 
 Để làm chủ Zephyr thay vì học vẹt từng ví dụ, hãy đi từ **Lớp 0 (Hệ sinh thái mã nguồn)** đi sâu dần qua **Hệ thống Build**, **Mô tả phần cứng**, **Mô hình Driver**, **Nhân RTOS**, **Dịch vụ OS**, rồi mới đến **Thực chiến thiết bị cụ thể (Lớp 6)**:
 
-```mermaid
-graph TD
-    subgraph L0["LỚP 0: HỆ SINH THÁI WORKSPACE & WEST MANIFEST (Meta-Layer)"]
-        W1["Meta-tool West & Cấu trúc Multi-Repo Workspace"]
-        W2["Manifest west.yml (Remotes, Projects, Group-Filter)"]
-        W3["Modules Hệ sinh thái: Vendor HALs (hal_nordic, hal_stm32...), MCUboot, LittleFS, LVGL"]
-        W4["3 Kiến trúc Dự án: Repo App, Workspace App, Freestanding & T2 Star Topology"]
-    end
+![[diagrams/00_zephyr_layered_architecture.drawio]]
 
-    subgraph L1["LỚP 1: HỆ THỐNG BUILD, CMAKE, SYSBUILD & RUNNERS"]
-        B1["Build 2 Pha: Configuration Phase & Compilation / Two-Pass Linking Phase"]
-        B2["CMakeLists.txt & Bản đồ Thư mục build/zephyr (zephyr.dts, .config, zephyr.map)"]
-        B3["Sysbuild v4.x: Quản lý Đa Image (MCUboot + App + Radio Core)"]
-        B4["West Runners: Nạp & Debug trừu tượng (J-Link, OpenOCD, UF2, PyOCD)"]
-    end
-
-    subgraph L2["LỚP 2: MÔ TẢ PHẦN CỨNG & CẤU HÌNH TÍNH NĂNG"]
-        H1["Hardware Model v2 (HWMv2): arch -> soc -> boards/vendor/board -> shields"]
-        H2["DeviceTree (.dtsi -> .dts -> .overlay) & YAML Bindings (dts/bindings)"]
-        H3["Pinctrl Subsystem (default/sleep states) & Macro C (devicetree_generated.h)"]
-        H4["Kconfig System (_defconfig -> prj.conf -> autoconf.h) & Cầu nối DT_HAS_*"]
-    end
-
-    subgraph L3["LỚP 3: MÔ HÌNH THIẾT BỊ, DRIVER & NGOẠI VI ĐẶC BIỆT"]
-        D1["Giải phẫu struct device (ROM: config/api vs RAM: state/data)"]
-        D2["5 Cấp độ Khởi tạo trước main(): EARLY -> PRE_KERNEL_1/2 -> POST_KERNEL -> APPLICATION"]
-        D3["Ngoại vi Bình thường qua DTS: GPIO, UART, I2C, SPI, PWM, ADC, Sensor API"]
-        D4["Ngoại vi Đặc biệt (PPI, PIO, HRTIM): Vendor HAL (nrfx/LL) + IRQ_CONNECT"]
-        D5["Thiết bị Chưa Hỗ trợ: Bus App-Level, Node Overlay & Out-of-Tree Custom Driver"]
-    end
-
-    subgraph L4["LỚP 4: NHÂN THỜI GIAN THỰC (RTOS KERNEL SERVICES)"]
-        K1["Threads & Scheduler: Cooperative (<0) vs Preemptive (>=0), User Mode MPU"]
-        K2["Interrupts (ISR) & Bottom-half: k_timer vs Workqueue (k_work, k_work_delayable)"]
-        K3["Đồng bộ hóa: k_sem, k_mutex (Priority Inheritance), k_condvar, k_event, k_poll"]
-        K4["Truyền dữ liệu IPC: k_msgq, k_fifo, k_pipe, k_mbox & Kiến trúc ZBus (Pub/Sub)"]
-        K5["Quản lý Bộ nhớ: Thread Stack, k_heap, Memory Slabs (k_mem_slab)"]
-    end
-
-    subgraph L5["LỚP 5: DỊCH VỤ HỆ ĐIỀU HÀNH & KẾT NỐI"]
-        S1["Deferred Logging Subsystem & Interactive Shell CLI"]
-        S2["Lưu trữ bền vững: Flash Partitions, NVS, Settings, VFS (LittleFS/FatFs) & MCUboot"]
-        S3["Quản lý Năng lượng: System PM & Device Runtime PM (Chuyển pinctrl sleep)"]
-        S4["Kết nối: Kiến trúc BLE Stack (Controller/HCI/Host) & Networking BSD Sockets"]
-    end
-
-    subgraph L6["LỚP 6: THỰC CHIẾN PHẦN CỨNG CỤ THỂ (nRF52840 / XIAO BLE SENSE)"]
-        T1["Workflow 4 bước truy vết ngoại vi PWM + Pinctrl trên nRF52840"]
-        T2["Kiến trúc UF2 Bootloader (GhostFAT RAM), Family ID & Phân tích QSPI P25Q16H"]
-    end
-
-    L0 ==> L1 ==> L2 ==> L3 ==> L4 ==> L5 ==> L6
-```
+> *[Mở sơ đồ Draw.io: `00_zephyr_layered_architecture.drawio`](./diagrams/00_zephyr_layered_architecture.drawio)*
 
 ---
 
@@ -109,20 +59,9 @@ graph TD
 
 ### Sơ đồ Cây Quyết Định Khi Gặp Bất Kỳ Phần Cứng Nào
 
-```mermaid
-flowchart TD
-    Start["Cần giao tiếp với Phần cứng X trong Zephyr"] --> Q1{"X là Ngoại vi nội MCU\nhay IC/Thiết bị ngoài?"}
+![[diagrams/00_hardware_decision_tree.drawio]]
 
-    Q1 -- "Ngoại vi nội MCU" --> Q2{"Zephyr có Subsystem API chuẩn\n(GPIO, I2C, SPI, UART, PWM, ADC)?"}
-    Q2 -- "Có" --> PathA["Dùng chuẩn DTS + Kconfig + Zephyr API\n(Lớp 2 & Lớp 3)"]
-    Q2 -- "Không / Cần tính năng đặc sản hãng\n(PPI, PIO, HRTIM, RMT, Zero-latency)" --> PathB["Dùng Vendor HAL (nrfx / STM32 LL) hoặc MMIO\n+ Tắt driver Zephyr trùng\n+ Nối ngắt bằng IRQ_CONNECT()"]
-
-    Q1 -- "IC / Thiết bị ngoài\n(Cảm biến, Màn hình, PMIC, IC nhớ)" --> Q3{"Đã có driver & YAML binding\ntrong zephyr/drivers & dts/bindings?"}
-    Q3 -- "Có sẵn" --> PathC["Bật node trong app.overlay\n+ Bật CONFIG_* trong prj.conf\n+ Gọi qua Subsystem API"]
-    Q3 -- "Chưa hỗ trợ" --> Q4{"Mức độ tái sử dụng & Quy mô dự án?"}
-    Q4 -- "Thử nghiệm nhanh / 1 dự án" --> PathD["Cấp 1-2: Giao tiếp qua I2C/SPI/UART Bus API\n(i2c_dt_spec / spi_dt_spec)"]
-    Q4 -- "Sản phẩm lớn / Nhiều dự án / Cần Init tự động" --> PathE["Cấp 3: Viết Out-of-Tree Custom Driver\n+ Custom YAML Binding + DEVICE_DT_INST_DEFINE()"]
-```
+> *[Mở sơ đồ Draw.io: `00_hardware_decision_tree.drawio`](./diagrams/00_hardware_decision_tree.drawio)*
 
 ---
 

@@ -67,12 +67,9 @@ Nếu bạn làm thiết bị y tế, công nghiệp hoặc thiết bị cần c
 
 Giống như mô hình Top-Half / Bottom-Half trong Linux Kernel, Zephyr tách biệt cực kỳ nghiêm ngặt giữa **Ngữ cảnh Ngắt (ISR Context)** và **Ngữ cảnh Luồng (Thread Context)**:
 
-```mermaid
-flowchart LR
-    HW["Phần cứng kích hoạt Ngắt\n(GPIO Button / DMA Done)"] --> ISR["Top-Half: Hàm ISR\n(Chạy siêu nhanh, KHÔNG block,\nKHÔNG dùng I2C/SPI/Mutex/printk)"]
-    ISR -- "k_work_submit(&my_work)" --> WQ["Bottom-Half: Workqueue Thread\n(Ngữ cảnh Thread thực thụ:\nĐược phép gọi I2C/SPI, Mutex, k_sleep)"]
-    ISR -- "k_sem_give / k_msgq_put(..., K_NO_WAIT)" --> AppThread["Application Thread đang ngủ đợi"]
-```
+![[diagrams/05_isr_workqueue_flow.drawio]]
+
+> *[Mở sơ đồ Draw.io: `05_isr_workqueue_flow.drawio`](./diagrams/05_isr_workqueue_flow.drawio)*
 
 ### Quy tắc vàng trong ISR & Bảng so sánh `k_timer` vs `k_work_delayable`:
 * Trong ISR (`k_is_in_isr() == true`): **Cấm tuyệt đối** mọi hàm có thể gây ngủ/chờ (không `k_msleep`, không `k_mutex_lock`, không đọc ghi I2C/SPI vì bus dùng Mutex!). Chỉ được phép dùng các hàm non-blocking với tham số `K_NO_WAIT` (`k_sem_give`, `k_msgq_put`, `k_work_submit`).
@@ -116,13 +113,9 @@ Khi dự án phát triển lên 5–10 module (Cảm biến IMU, Đo pin, Màn h
 
 **Zephyr ZBus (`<zephyr/zbus/zbus.h>`)** giải quyết bài toán này bằng kiến trúc **Publish / Subscribe** chạy tĩnh hoàn toàn (không cấp phát động):
 
-```mermaid
-graph LR
-    Sensor["Producer Thread\n(Đọc cảm biến)"] -- "zbus_chan_pub(&sensor_chan, &data, ...)" --> Chan["ZBus Channel: sensor_chan\n(Chứa bản tin + Validator)"]
-    Chan --> Obs1["Observer 1: Listener\n(Callback chạy đồng bộ tức thì)"]
-    Chan --> Obs2["Observer 2: Subscriber\n(Nhận thông báo kênh vào Thread BLE)"]
-    Chan --> Obs3["Observer 3: Msg Subscriber\n(Nhận bản sao dữ liệu vào Thread Flash)"]
-```
+![[diagrams/05_zbus_pubsub_architecture.drawio]]
+
+> *[Mở sơ đồ Draw.io: `05_zbus_pubsub_architecture.drawio`](./diagrams/05_zbus_pubsub_architecture.drawio)*
 
 ### Ba loại Observer trong ZBus (chọn đúng theo tốc độ & ngữ cảnh):
 1. **`ZBUS_LISTENER_DEFINE` (Đồng bộ):** Hàm callback chạy **ngay trong ngữ cảnh luồng gọi `zbus_chan_pub()`**. Tốc độ tức thì, 0 tốn thêm RAM hàng đợi, nhưng chỉ nên làm việc rất ngắn.

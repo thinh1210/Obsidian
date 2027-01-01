@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="uf2-ghostfat" name="XIAO UF2 GhostFAT Flow">
+    <mxGraphModel adaptiveColors="none" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Cơ Chế Nạp Firmware UF2 GhostFAT Trên RAM (Không Qua QSPI P25Q16H)" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#0F172A;ddRole=title;" vertex="1" parent="1">
+          <mxGeometry x="20" y="12" width="980" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="pc" value="Máy tính (Linux / Win)&lt;br&gt;&lt;small&gt;Copy file .uf2 vào&lt;br&gt;ổ ảo XIAO-SENSE&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#64748B;fontColor=#0F172A;fontSize=14;fontStyle=1;ddRole=neutral;" vertex="1" parent="1">
+          <mxGeometry x="20" y="128" width="195" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="gf" value="Bootloader GhostFAT&lt;br&gt;&lt;small&gt;Giả lập ổ FAT16 trên RAM&lt;br&gt;(ghostfat.c · 0x000F4000)&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=14;fontStyle=1;ddRole=step;" vertex="1" parent="1">
+          <mxGeometry x="295" y="128" width="220" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="chk" value="Magic &amp;amp;amp; UF2&lt;br&gt;&lt;small&gt;Family ID khớp?&lt;/small&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;fontColor=#451A03;fontSize=13;ddRole=decision;" vertex="1" parent="1">
+          <mxGeometry x="555" y="117" width="175" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="ok" value="Ghi Internal Flash&lt;br&gt;&lt;small&gt;Ghi thẳng payload 256-byte&lt;br&gt;vào 0x00027000 -&amp;gt; Tự Reset!&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#16A34A;fontColor=#064E3B;fontSize=14;fontStyle=1;ddRole=success;" vertex="1" parent="1">
+          <mxGeometry x="770" y="56" width="200" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="bad" value="Bỏ qua block (-1)&lt;br&gt;&lt;small&gt;Không ghi gì vào Flash!&lt;br&gt;PC vẫn báo copy xong (Cache)&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#DC2626;fontColor=#7F1D1D;fontSize=14;fontStyle=1;ddRole=error;" vertex="1" parent="1">
+          <mxGeometry x="770" y="196" width="200" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="e_pc_gf" value="USB 512B" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#2563EB;strokeWidth=1.5;fontSize=12;fontColor=#1D4ED8;ddRole=step;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="pc" target="gf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_gf_chk" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;strokeWidth=1.5;fontSize=12;fontColor=#334155;ddRole=neutral;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="gf" target="chk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_chk_ok" value="Khớp" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#16A34A;strokeWidth=1.5;fontSize=12;fontColor=#15803D;ddRole=success;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="chk" target="ok">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_chk_bad" value="Sai mã" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#DC2626;strokeWidth=1.5;fontSize=12;fontColor=#B91C1C;ddRole=error;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="chk" target="bad">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="Chip ngoài P25Q16H chỉ gây lỗi khi driver nrf_qspi_nor chạy tự động ở pha POST_KERNEL" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#475569;ddRole=legend;" vertex="1" parent="1">
+          <mxGeometry x="20" y="290" width="980" height="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

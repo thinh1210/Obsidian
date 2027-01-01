@@ -1,0 +1,73 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="hw-decision" name="Hardware Decision Tree">
+    <mxGraphModel adaptiveColors="none" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Cây Quyết Định Chọn Cách Truy Cập Phần Cứng Trong Zephyr" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#0F172A;ddRole=title;" vertex="1" parent="1">
+          <mxGeometry x="20" y="12" width="960" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="Cần giao tiếp Phần cứng X&lt;br&gt;&lt;small&gt;Trong dự án Zephyr RTOS&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#16A34A;fontColor=#064E3B;fontSize=14;fontStyle=1;ddRole=success;" vertex="1" parent="1">
+          <mxGeometry x="350" y="64" width="260" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="q1" value="Ngoại vi nội MCU&lt;br&gt;&lt;small&gt;hay IC / Thiết bị ngoài?&lt;/small&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;fontColor=#451A03;fontSize=13;ddRole=decision;" vertex="1" parent="1">
+          <mxGeometry x="360" y="160" width="240" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s_q1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;strokeWidth=1.5;fontSize=12;fontColor=#334155;ddRole=neutral;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="start" target="q1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q2" value="Có Subsystem API&lt;br&gt;&lt;small&gt;chuẩn (GPIO/I2C/SPI/PWM)?&lt;/small&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;fontColor=#451A03;fontSize=13;ddRole=decision;" vertex="1" parent="1">
+          <mxGeometry x="90" y="326" width="250" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="q3" value="Đã có driver &amp;amp; YAML&lt;br&gt;&lt;small&gt;trong zephyr/drivers?&lt;/small&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;fontColor=#451A03;fontSize=13;ddRole=decision;" vertex="1" parent="1">
+          <mxGeometry x="600" y="326" width="250" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="e_q1_q2" value="Nội MCU" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#2563EB;strokeWidth=1.5;fontSize=12;fontColor=#1D4ED8;ddRole=step;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="q1" target="q2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_q1_q3" value="IC ngoài" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7C3AED;strokeWidth=1.5;fontSize=12;fontColor=#6D28D9;ddRole=custom;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="q1" target="q3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pa" value="Dùng chuẩn DTS + Kconfig&lt;br&gt;&lt;small&gt;app.overlay + prj.conf&lt;br&gt;Zephyr Subsystem API (Lớp 2 &amp;amp; 3)&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=14;ddRole=step;" vertex="1" parent="1">
+          <mxGeometry x="15" y="504" width="210" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="pb" value="Dùng Vendor HAL / MMIO&lt;br&gt;&lt;small&gt;nrfx / STM32 LL trực tiếp&lt;br&gt;Tắt driver trùng + IRQ_CONNECT()&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#EA580C;fontColor=#431407;fontSize=14;ddRole=warning;" vertex="1" parent="1">
+          <mxGeometry x="245" y="504" width="220" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="e_q2_pa" value="Có" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#16A34A;strokeWidth=1.5;fontSize=12;fontColor=#15803D;ddRole=success;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="q2" target="pa">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_q2_pb" value="Không / Đặc sản" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#EA580C;strokeWidth=1.5;fontSize=12;fontColor=#C2410C;ddRole=warning;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="q2" target="pb">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pc" value="Dùng driver có sẵn&lt;br&gt;&lt;small&gt;Bật node trong app.overlay&lt;br&gt;CONFIG_* + Subsystem API&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=14;ddRole=step;" vertex="1" parent="1">
+          <mxGeometry x="495" y="504" width="200" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="q4" value="Quy mô &amp;amp;&lt;br&gt;&lt;small&gt;tái sử dụng?&lt;/small&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;fontColor=#451A03;fontSize=13;ddRole=decision;" vertex="1" parent="1">
+          <mxGeometry x="725" y="496" width="200" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="e_q3_pc" value="Có sẵn" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#16A34A;strokeWidth=1.5;fontSize=12;fontColor=#15803D;ddRole=success;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="q3" target="pc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_q3_q4" value="Chưa hỗ trợ" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7C3AED;strokeWidth=1.5;fontSize=12;fontColor=#6D28D9;ddRole=custom;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="q3" target="q4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pd" value="Cấp 1–2: Bus API ở App&lt;br&gt;&lt;small&gt;DEVICE_DT_GET(i2c0/spi1)&lt;br&gt;i2c_dt_spec / spi_dt_spec&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#2E1065;fontSize=14;ddRole=custom;" vertex="1" parent="1">
+          <mxGeometry x="535" y="668" width="205" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="pe" value="Cấp 3: Out-of-Tree Driver&lt;br&gt;&lt;small&gt;Custom YAML Binding +&lt;br&gt;DEVICE_DT_INST_DEFINE()&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#2E1065;fontSize=14;ddRole=custom;" vertex="1" parent="1">
+          <mxGeometry x="760" y="668" width="215" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="e_q4_pd" value="Nhanh / 1 dự án" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7C3AED;strokeWidth=1.5;fontSize=12;fontColor=#6D28D9;ddRole=custom;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="q4" target="pd">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_q4_pe" value="Lớn / Đa dự án" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7C3AED;strokeWidth=1.5;fontSize=12;fontColor=#6D28D9;ddRole=custom;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="q4" target="pe">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="Gợi ý: Xanh dương = Chuẩn Zephyr | Cam = Ngoại vi đặc biệt (HAL) | Tím = Thiết bị chưa hỗ trợ" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#475569;ddRole=legend;" vertex="1" parent="1">
+          <mxGeometry x="20" y="762" width="960" height="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="zbus-pubsub" name="Zephyr ZBus Pub/Sub">
+    <mxGraphModel adaptiveColors="none" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Kiến Trúc Publish / Subscribe Với Zephyr ZBus (Không Spaghettis Queue)" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#0F172A;ddRole=title;" vertex="1" parent="1">
+          <mxGeometry x="20" y="12" width="1000" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="prod" value="Producer Thread&lt;br&gt;&lt;small&gt;Đọc cảm biến IMU / ADC&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=14;fontStyle=1;ddRole=step;" vertex="1" parent="1">
+          <mxGeometry x="20" y="162" width="195" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="chan" value="ZBus Channel&lt;br&gt;&lt;small&gt;imu_chan (bản tin +&lt;br&gt;Validator tĩnh)&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;fontColor=#451A03;fontSize=14;fontStyle=1;ddRole=decision;" vertex="1" parent="1">
+          <mxGeometry x="320" y="157" width="210" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="o1" value="Observer 1 · Listener&lt;br&gt;&lt;small&gt;Callback đồng bộ tức thì&lt;br&gt;(ngữ cảnh Publisher, 0 RAM queue)&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#EA580C;fontColor=#431407;fontSize=14;ddRole=warning;" vertex="1" parent="1">
+          <mxGeometry x="680" y="62" width="290" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="o2" value="Observer 2 · Subscriber&lt;br&gt;&lt;small&gt;Nhận thông báo tên kênh&lt;br&gt;vào Thread BLE (đọc mới nhất)&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#2E1065;fontSize=14;ddRole=custom;" vertex="1" parent="1">
+          <mxGeometry x="680" y="163" width="290" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="o3" value="Observer 3 · Msg Subscriber&lt;br&gt;&lt;small&gt;Nhận bản sao mọi gói tin&lt;br&gt;vào Thread Flash (không rớt gói)&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#16A34A;fontColor=#064E3B;fontSize=14;ddRole=success;" vertex="1" parent="1">
+          <mxGeometry x="680" y="264" width="290" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="e_p_c" value="zbus_chan_pub()" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#2563EB;strokeWidth=1.5;fontSize=12;fontColor=#1D4ED8;ddRole=step;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="prod" target="chan">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c_o1" value="sync cb" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#EA580C;strokeWidth=1.5;fontSize=12;fontColor=#C2410C;ddRole=warning;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="chan" target="o1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c_o2" value="async notify" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;strokeColor=#7C3AED;strokeWidth=1.5;fontSize=12;fontColor=#6D28D9;ddRole=custom;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="chan" target="o2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_c_o3" value="async copy" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;strokeColor=#16A34A;strokeWidth=1.5;fontSize=12;fontColor=#15803D;ddRole=success;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="chan" target="o3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="Producer hoàn toàn không cần biết có bao nhiêu Observer đang đăng ký nhận dữ liệu" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#475569;ddRole=legend;" vertex="1" parent="1">
+          <mxGeometry x="20" y="350" width="1000" height="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

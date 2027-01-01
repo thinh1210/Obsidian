@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="nrf52840-boot" name="nRF52840 Boot Flow">
+    <mxGraphModel adaptiveColors="none" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Chuỗi Khởi Động Của nRF52840 Từ Vector Table 0x00000000" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#0F172A;ddRole=title;" vertex="1" parent="1">
+          <mxGeometry x="20" y="12" width="980" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="rst" value="CPU Reset (Cortex-M4F)&lt;br&gt;&lt;small&gt;Luôn đọc Vector Table tại 0x00000000&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#16A34A;fontColor=#064E3B;fontSize=14;fontStyle=1;ddRole=success;" vertex="1" parent="1">
+          <mxGeometry x="335" y="62" width="310" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="cmbr" value="0x00000000&lt;br&gt;&lt;small&gt;đang chứa gì?&lt;/small&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;fontColor=#451A03;fontSize=13;ddRole=decision;" vertex="1" parent="1">
+          <mxGeometry x="385" y="156" width="210" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r_cm" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;strokeWidth=1.5;fontSize=12;fontColor=#334155;ddRole=neutral;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="rst" target="cmbr">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mbr" value="MBR (0x00000000 - 0x1000)&lt;br&gt;&lt;small&gt;Đọc UICR.NRFFW[0] = 0x000F4000&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;fontColor=#0F172A;fontSize=14;ddRole=step;" vertex="1" parent="1">
+          <mxGeometry x="130" y="308" width="280" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="direct" value="Chạy thẳng App / MCUboot&lt;br&gt;&lt;small&gt;Đã xóa trắng bằng SWD&lt;br&gt;Link trực tiếp tại 0x00000000&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#EA580C;fontColor=#431407;fontSize=14;ddRole=warning;" vertex="1" parent="1">
+          <mxGeometry x="600" y="308" width="290" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cm_mbr" value="Có MBR + UF2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#2563EB;strokeWidth=1.5;fontSize=12;fontColor=#1D4ED8;ddRole=step;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="cmbr" target="mbr">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cm_dir" value="Không có MBR" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#EA580C;strokeWidth=1.5;fontSize=12;fontColor=#C2410C;ddRole=warning;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="cmbr" target="direct">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bc" value="Double-tap RST /&lt;br&gt;&lt;small&gt;Chân DFU?&lt;/small&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;fontColor=#451A03;fontSize=13;ddRole=decision;" vertex="1" parent="1">
+          <mxGeometry x="165" y="422" width="210" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="e_mbr_bc" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#475569;strokeWidth=1.5;fontSize=12;fontColor=#334155;ddRole=neutral;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="mbr" target="bc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uf2" value="UF2 Bootloader (0xF4000)&lt;br&gt;&lt;small&gt;Mở ổ USB ảo XIAO-SENSE&lt;br&gt;(GhostFAT trên RAM)&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;fontColor=#2E1065;fontSize=14;fontStyle=1;ddRole=custom;" vertex="1" parent="1">
+          <mxGeometry x="20" y="582" width="235" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="app" value="App Zephyr (0x00027000)&lt;br&gt;&lt;small&gt;code_partition&lt;br&gt;(CONFIG_USE_DT_CODE_PARTITION=y)&lt;/small&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#16A34A;fontColor=#064E3B;fontSize=14;fontStyle=1;ddRole=success;" vertex="1" parent="1">
+          <mxGeometry x="285" y="582" width="270" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="e_bc_uf2" value="Có" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7C3AED;strokeWidth=1.5;fontSize=12;fontColor=#6D28D9;ddRole=custom;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="bc" target="uf2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_bc_app" value="Boot thường" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#16A34A;strokeWidth=1.5;fontSize=12;fontColor=#15803D;ddRole=success;labelBackgroundColor=#FFFFFF;defaultLabelBackgroundColor=page;" edge="1" parent="1" source="bc" target="app">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="Nếu Mass Erase bằng SWD mất MBR ở 0x00000000 -&gt; phải set CONFIG_USE_DT_CODE_PARTITION=n" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#475569;ddRole=legend;" vertex="1" parent="1">
+          <mxGeometry x="20" y="670" width="980" height="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
